@@ -1,0 +1,16 @@
+airport,day,role,model,peak,peak_time,area_flight_hours,rmse_vs_observed_05_24,recovery_h_after_restore
+DCA,2023-01-11,event,observed,68,09:00,500.1,0.0,14.07
+DCA,2023-01-11,event,M0 schedule-only,35,09:00,61.5,27.56,1.37
+DCA,2023-01-11,event,M1 aircraft-coupled MTT=20,37,11:00,231.8,17.76,13.2
+DCA,2023-01-11,event,M1 aircraft-coupled MTT=30,39,12:00,254.0,16.96,13.32
+DCA,2023-01-11,event,M1 aircraft-coupled MTT=45,42,12:00,291.9,15.99,13.43
+IAD,2023-01-11,event,observed,31,08:51,117.0,0.0,11.07
+IAD,2023-01-11,event,M0 schedule-only,27,09:00,32.0,5.8,0.97
+IAD,2023-01-11,event,M1 aircraft-coupled MTT=20,27,09:00,58.2,4.46,0.97
+IAD,2023-01-11,event,M1 aircraft-coupled MTT=30,27,09:00,62.5,4.31,0.97
+IAD,2023-01-11,event,M1 aircraft-coupled MTT=45,27,09:00,69.8,4.1,0.97
+BWI,2023-01-11,event,observed,50,09:10,441.2,0.0,15.13
+BWI,2023-01-11,event,M0 schedule-only,25,08:55,40.5,23.57,0.87
+BWI,2023-01-11,event,M1 aircraft-coupled MTT=20,38,11:05,228.7,13.56,14.65
+BWI,2023-01-11,event,M1 aircraft-coupled MTT=30,39,11:22,248.9,12.83,14.82
+BWI,2023-01-11,event,M1 aircraft-coupled MTT=45,39,11:05,281.4,11.86,15.07

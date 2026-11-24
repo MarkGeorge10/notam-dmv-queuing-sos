@@ -1,0 +1,16 @@
+item,value
+raw_records_nationwide,538837
+duplicate_records_removed,0
+dmv_records_origin_or_dest,45508
+dmv_departures,22753
+dmv_departures_cancelled,346
+dmv_departures_diverted,30
+departures_flag_bad_crs_time,0
+departures_flag_delay_from_clock,0
+departures_flag_missing_actual,0
+departures_flag_dep_clock_mismatch,0
+departures_flag_wheels_clock_mismatch,0
+departures_flag_missing_wheels_off,0
+departures_flag_date_rollover,40
+departures_flag_early_departure,13678
+departures_flag_missing_tail,24

@@ -1,0 +1,7 @@
+time_or_date,airport,claim,outlet,url,note
+2023-01-11 ~11:00,DCA,"49 flights canceled (10%), 128 delayed (28%); American most affected",DCist/WAMU citing FlightAware,https://dcist.com/story/23/01/11/dc-area-airports-recovering-faa-outage,"FlightAware counts arrivals+departures, all carriers"
+2023-01-11 ~11:00,IAD,"8 canceled (2%), 62 delayed (17%); United most delays",DCist/WAMU citing FlightAware,https://dcist.com/story/23/01/11/dc-area-airports-recovering-faa-outage,
+2023-01-11 ~11:00,BWI,"19 canceled (6%), 128 delayed (44%); Southwest most delays",DCist/WAMU citing FlightAware,https://dcist.com/story/23/01/11/dc-area-airports-recovering-faa-outage,
+2023-01-11 15:00,BWI,280 flights delayed; average delay over an hour; 40+ cancellations,CBS Baltimore,https://cbsnews.com/baltimore/news/aggravated-ridiculous-bwi-passengers-frustrated-by-flight-delays-due-to-faa-system-malfunction,consistent with BTS long tail
+2023-01-11,all,"Ground stop lifted 9:07 a.m. EST (FAA Acting Administrator, Senate testimony)",US DOT / Senate Commerce,https://www.transportation.gov/federal-aviation-administrations-notam-system-failure-and-its-impacts-resilient-national-airspace,differs from 8:50 statement -> window kept as parameter
+2023-01-11,DCA,"About 30 minutes after the stop was lifted, DCA board mostly red with few departures",Reuters via mb.com.ph,https://mb.com.ph/2023/01/12/us-flights-grounded-over-system-outage-snarling-airports,consistent with slow post-restoration throughput

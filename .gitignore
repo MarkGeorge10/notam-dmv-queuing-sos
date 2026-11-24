@@ -1,0 +1,8 @@
+# raw BTS archive (download per README / config.yaml)
+data/raw/*.zip
+data/raw/*.csv
+# source PDFs not redistributed
+data/external/*.pdf
+__pycache__/
+.pytest_cache/
+.DS_Store

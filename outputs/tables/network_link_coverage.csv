@@ -1,0 +1,7 @@
+Origin,role,inbound_cancelled_or_diverted,linked,no_inbound_found(first_flight_or_untracked)
+BWI,comparison,2,1183,32
+BWI,event,11,208,3
+DCA,comparison,6,2037,21
+DCA,event,19,309,6
+IAD,comparison,2,519,55
+IAD,event,1,95,9

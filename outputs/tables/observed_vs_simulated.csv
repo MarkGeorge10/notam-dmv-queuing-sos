@@ -1,0 +1,19 @@
+airport,source,demand,peak,peak_time,area_flight_hours,recovery_h_after_09:00,rmse_vs_observed_05_24
+DCA,observed (BTS gate backlog),operated,68.0,09:00,500.1,14.07,0.0
+DCA,M(t)/M(t)/1,all_scheduled,54.9,09:00,162.8,3.733,20.77
+DCA,M(t)/M(t)/1,operated,34.1,09:00,70.3,1.833,26.96
+DCA,Sched/M(t)/1,all_scheduled,58.5,09:01,164.8,3.233,20.91
+DCA,Sched/M(t)/1,operated,36.5,09:00,74.7,1.583,26.81
+DCA,Sec20.16 difference equations E[N],operated,34.2,09:00,71.0,,26.94
+IAD,observed (BTS gate backlog),operated,31.0,08:51,117.0,11.07,0.0
+IAD,M(t)/M(t)/1,all_scheduled,27.6,09:00,44.3,1.133,4.91
+IAD,M(t)/M(t)/1,operated,25.4,09:00,38.6,1.058,5.27
+IAD,Sched/M(t)/1,all_scheduled,29.9,09:00,42.5,1.117,5.1
+IAD,Sched/M(t)/1,operated,27.9,09:00,37.2,1.017,5.44
+IAD,Sec20.16 difference equations E[N],operated,25.4,09:00,38.6,,5.29
+BWI,observed (BTS gate backlog),operated,50.0,09:10,441.2,15.13,0.0
+BWI,M(t)/M(t)/1,all_scheduled,32.5,09:00,77.4,2.367,21.24
+BWI,M(t)/M(t)/1,operated,26.8,09:00,58.4,1.55,22.55
+BWI,Sched/M(t)/1,all_scheduled,31.2,08:55,70.4,2.117,21.76
+BWI,Sched/M(t)/1,operated,25.9,08:55,53.8,1.017,22.87
+BWI,Sec20.16 difference equations E[N],operated,26.8,09:00,58.1,,22.55

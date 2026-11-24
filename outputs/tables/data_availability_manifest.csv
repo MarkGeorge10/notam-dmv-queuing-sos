@@ -1,0 +1,20 @@
+component,source,url,access,status,data_class,note,status_checked
+"Flights: schedule, delays, cancellations","BTS Reporting Carrier On-Time Performance, Jan 2023",https://www.transtats.bts.gov/PREZIP/,public ZIP,obtained and inspected,observed,"Reporting carriers only; e.g. ~114 IAD departures/day, well below total IAD traffic.",2026-11-22
+Departure backlog,Derived from BTS timestamps,-,-,computed,derived,"Schedule backlog, not a physical runway queue; cancellations excluded and reported separately.",2026-11-22
+Passengers per flight,"BTS T-100 Domestic Segment (monthly, carrier x route)",https://www.transtats.bts.gov/,public download,"obtained 2026-11-22 (data/external, DMV-origin class F)",observed (monthly average),"Gives average load per route-month, not per flight; still an assumption for a specific flight.",2026-11-22
+Event timeline,FAA NOTAM statement,https://www.faa.gov/newsroom/faa-notam-statement,public web page,read,observed (announcement times),7:15 a.m. pause until 9 a.m.; 8:50 a.m. ground stop lifted. Not airport-specific restriction times.,2026-11-22
+Metro daily / station-day ridership,WMATA Ridership Data Portal (Full Data CSV export),https://www.wmata.com/about/open-data-hub/ridership-data.html,public dashboard export,"obtained 2026-11-22: DCA, Dulles, all-stations weekday entries Jan-Feb 2023",observed,Service day 4:00-3:59; non-tapped entries added Jan 2023.,2026-11-22
+Metro rail station-hour,WMATA planning_ridership@wmata.com request,-,request,unconfirmed,unavailable,Do not assume an hourly rail extract exists.,2026-11-22
+Virginia speeds / travel times,INRIX via RITIS PDA / RM3P,https://pda.ritis.org/suite,account required,permission needed,provider_estimated,Archive covers Jan 2023; segment completeness unchecked.,2026-11-22
+Virginia counts,VDOT / Arlington via RM3P API,https://rm3p.ritis.org/data/,account/API,event extract required,observed,-,2026-11-22
+Maryland counts,MDOT SHA Traffic Monitoring System,https://maps.roads.maryland.gov/itms_public/,public interface,station/date extraction required,observed,Do not substitute AADT.,2026-11-22
+Excess fuel and cost,Roads data + fuel model + price series,-,-,not computed,derived,Requires overlapping speed and volume observations.,2026-11-22
+Hotel daily demand,STR/CoStar academic custom extract,-,request / licence,request required,observed (provider panel),STR submission API is not a download API.,2026-11-22
+Short-term rental demand,AirDNA academic data,https://www.airdna.co/academics,request,request required,provider_estimated,"Reserved nights are modelled, not a transaction ledger.",2026-11-22
+Individual passenger transitions,None verified,-,-,not available,unavailable,Scenario-based only.,2026-11-22
+"Weather, comparison-day check","Iowa Environmental Mesonet ASOS daily (DCA, IAD, BWI)",https://mesonet.agron.iastate.edu/,public,obtained (data/external),observed,No snow on any comparison day or the event day; precipitation <= 0.08 in.,2026-11-22
+Gasoline price,"EIA weekly retail, Central Atlantic PADD 1B",https://www.eia.gov/,public,obtained (data/external),observed,$3.42/gal week ending 2023-01-09.,2026-11-22
+Passengers per departure (BWI),"BWI Monthly Statistical Report, Jan 2023",https://bwiairport.com/,public PDF,obtained (data/external),observed (monthly),Implies ~97-120 passengers per departure.,2026-11-22
+DCA/IAD monthly passengers,MWAA Air Traffic Statistics PDF,https://www.mwaa.com/,public PDF,"obtained (user-supplied PDF, data/external)",observed (monthly),"DCA ~71, IAD ~84 domestic pax per departure",2026-11-22
+Taxi trips to/from airports (DC-licensed taxis),DC DFHV / OpenDataDC Taxi Trips 2023,https://dcgov.box.com/v/taxi-trips-2023,public CC-BY,"obtained 2026-11-22 (January, airport-flagged, hourly)",observed,"Taxis only; ride-hailing data are not public per DFHV; times hour-rounded, treated as UTC.",2026-11-22
+"Local news evidence, event day","DCist, CBS Baltimore, DOT testimony, Reuters",-,public,compiled (data/external/news_evidence_2023_01_11.csv),observed (qualitative),FlightAware counts include arrivals.,2026-11-22
