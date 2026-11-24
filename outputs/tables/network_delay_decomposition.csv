@@ -1,0 +1,13 @@
+Origin,role,half,flights,total_pos_delay_min,explained_by_inbound_min,share_flights_waiting_on_inbound,share_delay_explained_by_inbound
+BWI,comparison,sched_12_on,707,5599.0,1664.0,0.051,0.297
+BWI,comparison,sched_before_12,510,2332.0,225.0,0.02,0.096
+BWI,event,sched_12_on,136,10749.0,6583.0,0.618,0.612
+BWI,event,sched_before_12,86,15721.0,7082.0,0.5,0.45
+DCA,comparison,sched_12_on,1235,8307.0,2454.0,0.069,0.295
+DCA,comparison,sched_before_12,829,3494.0,562.0,0.04,0.161
+DCA,event,sched_12_on,207,10116.0,5856.0,0.44,0.579
+DCA,event,sched_before_12,127,19892.0,7073.0,0.402,0.356
+IAD,comparison,sched_12_on,328,2447.0,862.0,0.034,0.352
+IAD,comparison,sched_before_12,248,2003.0,1.0,0.004,0.0
+IAD,event,sched_12_on,59,2650.0,1608.0,0.339,0.607
+IAD,event,sched_before_12,46,4371.0,362.0,0.109,0.083

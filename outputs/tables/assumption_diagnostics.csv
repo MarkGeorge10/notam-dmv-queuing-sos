@@ -1,0 +1,16 @@
+airport,series,window,scv,n,lambda_hat_per_min,k,df,chi2_obs,chi2_crit_0.05,p_value,share_zero_gaps,decision,dispersion_index_across_days,dispersion_index_within_day_10_16,lag1_autocorr_within_day
+DCA,scheduled interarrival (comparison days),ops_06_22,2.137,1947.0,0.4188,30.0,28.0,11509.5,41.34,0.0,0.404,reject exponential,,,
+DCA,scheduled interarrival (comparison days),midday_10_16,2.123,771.0,0.4305,30.0,28.0,4583.4,41.34,0.0,0.402,reject exponential,,,
+DCA,push-back gap while backlog>=2 (comparison days) PROXY,all,1.606,1194.0,0.4093,30.0,28.0,5423.9,41.34,0.0,0.214,reject exponential,,,
+DCA,push-back gap while backlog>=2 (event day) PROXY,all,5.944,332.0,0.318,30.0,28.0,1298.5,41.34,6.516267728322653e-256,0.172,reject exponential,,,
+DCA,15-min scheduled counts,ops_06_22,,,,,,,,,,Poisson counts imply index ~1 and no autocorrelation,0.161,4.044,-0.1
+IAD,scheduled interarrival (comparison days),ops_06_22,2.594,547.0,0.1303,30.0,28.0,1444.1,41.34,6.102512572187824e-287,0.252,reject exponential,,,
+IAD,scheduled interarrival (comparison days),midday_10_16,2.096,154.0,0.0898,30.0,28.0,380.9,41.34,1.4286265561061875e-63,0.208,reject exponential,,,
+IAD,push-back gap while backlog>=2 (comparison days) PROXY,all,4.171,206.0,0.2246,30.0,28.0,712.1,41.34,5.883740127825542e-132,0.184,reject exponential,,,
+IAD,push-back gap while backlog>=2 (event day) PROXY,all,2.614,93.0,0.1195,18.0,16.0,60.1,26.3,5.040856701796091e-07,0.065,reject exponential,,,
+IAD,15-min scheduled counts,ops_06_22,,,,,,,,,,Poisson counts imply index ~1 and no autocorrelation,0.23,4.534,0.414
+BWI,scheduled interarrival (comparison days),ops_06_22,1.585,1187.0,0.2486,30.0,28.0,7551.9,41.34,0.0,0.4,reject exponential,,,
+BWI,scheduled interarrival (comparison days),midday_10_16,1.373,410.0,0.238,30.0,28.0,2532.3,41.34,0.0,0.351,reject exponential,,,
+BWI,push-back gap while backlog>=2 (comparison days) PROXY,all,1.305,530.0,0.2978,30.0,28.0,1816.7,41.34,0.0,0.126,reject exponential,,,
+BWI,push-back gap while backlog>=2 (event day) PROXY,all,4.585,218.0,0.1906,30.0,28.0,493.7,41.34,1.3070094980335111e-86,0.133,reject exponential,,,
+BWI,15-min scheduled counts,ops_06_22,,,,,,,,,,Poisson counts imply index ~1 and no autocorrelation,0.062,2.096,0.361

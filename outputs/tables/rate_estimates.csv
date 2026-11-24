@@ -1,0 +1,4 @@
+airport,lambda_baseline_ops_avg,lambda_baseline_peak_hour,lambda_event_ops_avg,lambda_event_after_restoration,lambda_event_after_restoration_operated,mu_rolling60_max,mu_clockhour_q95,mu_busy_hours_mean,n_busy_hours,event_max_rolling60_departures_DIAGNOSTIC,observed_backlog_at_restoration
+DCA,24.4,38.0,24.5,24.0,18.0,42.0,34.0,24.3,61,36.0,68
+IAD,6.9,24.8,6.81,3.67,2.67,27.0,25.0,7.91,45,21.0,31
+BWI,14.9,26.0,14.88,13.0,9.67,28.0,25.05,14.6,58,28.0,49

@@ -1,0 +1,16 @@
+airport,model,peak,area_flight_hours,rmse_vs_observed_05_24
+BWI,M0 schedule-only,9.2,16.4,1.93
+BWI,M1 aircraft-coupled MTT=20,9.6,21.04,1.73
+BWI,M1 aircraft-coupled MTT=30,9.8,22.2,1.68
+BWI,M1 aircraft-coupled MTT=45,9.8,25.72,1.57
+BWI,observed,8.6,26.44,0.0
+DCA,M0 schedule-only,15.4,32.66,3.05
+DCA,M1 aircraft-coupled MTT=20,15.6,39.6,2.96
+DCA,M1 aircraft-coupled MTT=30,15.8,42.38,2.94
+DCA,M1 aircraft-coupled MTT=45,16.8,49.86,3.02
+DCA,observed,7.4,39.32,0.0
+IAD,M0 schedule-only,7.6,10.78,1.42
+IAD,M1 aircraft-coupled MTT=20,7.6,12.66,1.35
+IAD,M1 aircraft-coupled MTT=30,7.6,12.94,1.34
+IAD,M1 aircraft-coupled MTT=45,7.6,13.94,1.33
+IAD,observed,4.8,14.82,0.0

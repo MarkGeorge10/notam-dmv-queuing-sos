@@ -1,0 +1,10 @@
+Origin,period,CarrierDelay_share,WeatherDelay_share,NASDelay_share,SecurityDelay_share,LateAircraftDelay_share,cause_minutes_total
+BWI,comparison_days,0.401,0.007,0.243,0.0,0.349,6653.0
+BWI,event_sched_12_on,0.132,0.0,0.035,0.0,0.832,9410.0
+BWI,event_sched_before_12,0.303,0.0,0.174,0.016,0.508,15077.0
+DCA,comparison_days,0.401,0.017,0.215,0.0,0.367,11708.0
+DCA,event_sched_12_on,0.149,0.002,0.106,0.0,0.743,9217.0
+DCA,event_sched_before_12,0.224,0.0,0.388,0.0,0.388,18792.0
+IAD,comparison_days,0.41,0.108,0.252,0.0,0.231,4969.0
+IAD,event_sched_12_on,0.105,0.0,0.101,0.012,0.782,2286.0
+IAD,event_sched_before_12,0.15,0.0,0.76,0.0,0.09,3819.0

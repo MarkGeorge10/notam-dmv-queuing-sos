@@ -1,0 +1,76 @@
+# NOTAM outage (Jan 11, 2023) - DMV flight-queue analysis configuration
+# All clock times are local Eastern time (DCA, IAD and BWI are all in America/New_York).
+
+data:
+  bts_zip: data/raw/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2023_1.zip
+  bts_url: https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2023_1.zip
+  processed_dir: data/processed
+  keep_nationwide: true          # write a slim nationwide file for later aircraft-rotation work
+
+airports: [DCA, IAD, BWI]
+
+dates:
+  event: "2023-01-11"
+  pre_event: "2023-01-10"
+  recovery: ["2023-01-12", "2023-01-13"]
+  # Days excluded from the comparison pool regardless of the data-driven screen
+  holidays: ["2023-01-02", "2023-01-16"]   # New Year (observed), MLK Day
+  exclude_window: ["2023-01-10", "2023-01-13"]
+
+comparison_screen:               # transparent rule for choosing baseline days
+  weekdays: [1, 2, 3, 4]         # BTS DayOfWeek: 1=Mon ... 7=Sun  (Mon-Thu)
+  max_cancel_rate: 0.02          # at every DMV airport
+  max_mean_dep_delay_min: 10.0   # at every DMV airport
+  max_days: 6
+
+analysis:
+  bin_minutes: 15
+  ops_start: "06:00"
+  ops_end: "22:00"
+  horizon_end_hours: 36          # backlog curves run to 12:00 next day
+
+recovery_rule:
+  # Recovered = event backlog <= baseline mean + max(k*SD, floor) for `hold_minutes`
+  k_sd: 2.0
+  floor_flights: 2.0
+  hold_minutes: 60
+
+capacity:
+  # mu candidates come from comparison days only (never from the event day)
+  hourly_quantile: 0.95
+  sensitivity_multipliers: [0.8, 0.9, 1.0, 1.1, 1.25]
+
+disruption:
+  # FAA statement: 7:15 a.m. EST pause of domestic departures "until 9 a.m. Eastern";
+  # 8:50 a.m. EST "The ground stop has been lifted". Airport-specific restriction times
+  # are NOT published, so the window is a parameter, not an observation.
+  base_start: "07:15"
+  base_end: "09:00"
+  start_grid: ["06:45", "07:00", "07:15", "07:30"]
+  end_grid: ["08:50", "09:00", "09:15", "09:30"]
+  surge_multipliers: [1.0, 1.15, 1.3]   # post-restoration service rate relative to mu
+
+simulation:
+  seed: 20230111
+  replications: 500
+  stationary_rhos: [0.5, 0.7, 0.8, 0.9]
+  stationary_mu: 30.0            # flights/hour for the validation runs
+  stationary_hours: 2000
+  warmup_hours: 200
+
+passengers:                      # ASSUMPTIONS - BTS on-time data contain no passenger counts
+  pax_per_cancelled_departure: {low: 70, base: 100, high: 140}
+  response_shares:               # shares sum to 1 within each scenario
+    low:  {wait_airport: 0.60, return_home: 0.20, hotel_or_str: 0.08, switch_airport: 0.07, rail_or_road: 0.05}
+    base: {wait_airport: 0.45, return_home: 0.25, hotel_or_str: 0.12, switch_airport: 0.08, rail_or_road: 0.10}
+    high: {wait_airport: 0.30, return_home: 0.30, hotel_or_str: 0.18, switch_airport: 0.10, rail_or_road: 0.12}
+
+costs:                           # ASSUMPTIONS for lodging (no hotel data yet); A4A figures are in data/external
+  hotel_share: 0.12              # share of displaced passengers who stay overnight in paid lodging
+  persons_per_room: 1.5
+  room_rate_usd: 150             # placeholder until STR data are obtained
+  load_uncertainty: 0.15         # +/- band on monthly-average passengers per departure
+
+network:                         # aircraft-rotation network (Sec. 20.10 extension)
+  mtt_minutes: 30                # minimum turn time used for the delay decomposition
+  mtt_grid: [20, 30, 45]         # sensitivity for the replay

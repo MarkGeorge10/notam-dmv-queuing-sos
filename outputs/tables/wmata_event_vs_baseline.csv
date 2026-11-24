@@ -1,0 +1,13 @@
+station,date,entries,baseline_mean,baseline_sd,pct_vs_baseline,z
+All stations,2023-01-10,323040,325188,27536,-0.7,-0.08
+All stations,2023-01-11,331575,325188,27536,2.0,0.23
+All stations,2023-01-12,311132,325188,27536,-4.3,-0.51
+All stations,2023-01-13,277632,325188,27536,-14.6,-1.73
+Dulles Airport,2023-01-10,1085,1102,140,-1.6,-0.12
+Dulles Airport,2023-01-11,1050,1102,140,-4.7,-0.37
+Dulles Airport,2023-01-12,1118,1102,140,1.4,0.11
+Dulles Airport,2023-01-13,1310,1102,140,18.9,1.49
+Reagan National Airport,2023-01-10,3410,3587,337,-4.9,-0.53
+Reagan National Airport,2023-01-11,2875,3587,337,-19.9,-2.12
+Reagan National Airport,2023-01-12,3362,3587,337,-6.3,-0.67
+Reagan National Airport,2023-01-13,3717,3587,337,3.6,0.38

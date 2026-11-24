@@ -1,0 +1,14 @@
+item,value,source
+"BWI enplaned passengers, Jan 2023",883747.0,BWI Monthly Statistical Report Jan 2023 (bwiairport.com/wp-content/uploads/statistics/Jan2023.pdf)
+"BWI total aircraft operations, Jan 2023",18279.0,same
+"A4A direct aircraft operating cost per block minute, 2023 (USD)",100.8,"Airlines for America, U.S. Passenger Carrier Delay Costs"
+"A4A fuel cost per block minute, 2023 (USD)",37.27,same
+A4A value of passenger time (USD/hour),47.0,Airlines for America (2024 release)
+"DCA commercial enplaned passengers, Jan 2023",870239.0,"MWAA Monthly Air Traffic Summary Report, January 2023 (1-23 ATS 3.9.23.pdf)"
+"DCA commercial aircraft operations, Jan 2023",25344.0,"MWAA Monthly Air Traffic Summary Report, January 2023 (1-23 ATS 3.9.23.pdf)"
+"DCA domestic commercial enplaned passengers, Jan 2023",856784.0,"MWAA Monthly Air Traffic Summary Report, January 2023 (1-23 ATS 3.9.23.pdf)"
+"DCA domestic commercial aircraft operations, Jan 2023",24083.0,"MWAA Monthly Air Traffic Summary Report, January 2023 (1-23 ATS 3.9.23.pdf)"
+"IAD commercial enplaned passengers, Jan 2023",791895.0,"MWAA Monthly Air Traffic Summary Report, January 2023 (1-23 ATS 3.9.23.pdf)"
+"IAD commercial aircraft operations, Jan 2023",15983.0,"MWAA Monthly Air Traffic Summary Report, January 2023 (1-23 ATS 3.9.23.pdf)"
+"IAD domestic commercial enplaned passengers, Jan 2023",522246.0,"MWAA Monthly Air Traffic Summary Report, January 2023 (1-23 ATS 3.9.23.pdf)"
+"IAD domestic commercial aircraft operations, Jan 2023",12505.0,"MWAA Monthly Air Traffic Summary Report, January 2023 (1-23 ATS 3.9.23.pdf)"

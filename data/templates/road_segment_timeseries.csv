@@ -1,0 +1,1 @@
+segment_or_station_id,timestamp_local,timezone,direction,segment_length_mi,speed_mph,travel_time_min,vehicle_count,vehicle_class,quality_flag,map_version,source

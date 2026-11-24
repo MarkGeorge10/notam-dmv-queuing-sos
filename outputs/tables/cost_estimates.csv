@@ -1,0 +1,5 @@
+airport,excess_gate_delay_aircraft_min [observed],excess_cancellations [observed],"airline_cost_low_usd [derived, no fuel]","airline_cost_high_usd [derived, full block cost]",pax_per_departure_MWAA_BWI [observed monthly avg],"excess_pax_delay_hours [derived, T-100 route loads]",pax_time_cost_usd [derived],pax_time_cost_low_usd,pax_time_cost_high_usd,"excess_displaced_pax [derived, T-100 route loads]",hotel_room_nights_ASSUMED,hotel_spend_usd_ASSUMED
+DCA,27648.0,80.6,1756465.0,2786898.0,71.2,32375.0,1521629.0,1293385.0,1749874.0,4332.0,347.0,52050.0
+IAD,6131.0,8.6,389502.0,618005.0,83.5,11600.0,545209.0,463427.0,626990.0,681.0,54.0,8100.0
+BWI,24884.0,21.0,1580868.0,2508287.0,96.7,47409.0,2228204.0,1893973.0,2562434.0,2151.0,172.0,25800.0
+DMV total (reporting carriers),58663.0,110.19999999999999,3726835.0,5913190.0,,91384.0,4295042.0,3650785.0,4939298.0,7164.0,573.0,85950.0

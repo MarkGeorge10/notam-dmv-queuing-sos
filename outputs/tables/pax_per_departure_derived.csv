@@ -1,0 +1,4 @@
+airport,pax_per_departure,basis
+DCA,71.2,MWAA domestic commercial
+IAD,83.5,MWAA domestic commercial
+BWI,96.7,BWI all operations (incl. GA/military -> lower bound)
