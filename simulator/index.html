@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOTAM SoS Simulator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a research simulation workstation for a PhD defence; calm, exact, every number traceable.
+   IDEA: an air-traffic operations console: dark scope, coloured traffic, a data-class tag on every figure.
+   PICTURE: the live map with airports, queues and aircraft moving, driven by the engine.
+   COLOUR and TYPE: navy ground; blue normal, orange delayed, red disruption, green recovered, purple shared systems; IBM Plex.
+   LAYOUT: controls left, workspace with tabs right, sticky timeline and event log below. */
+:root{color-scheme:dark;--bg:#0b1424;--panel:#111d33;--panel2:#16243f;--line:#24365a;--ink:#e6ecf7;--muted:#93a3bf;--dim:#61718f;
+--blue:#5aa2ff;--orange:#ff9f43;--red:#ff5d5d;--green:#43d39e;--purple:#b48cff;--land:#15223b;--land2:#1a2a47}
+:root[data-theme=light]{color-scheme:light;--bg:#eef2f8;--panel:#ffffff;--panel2:#f3f6fb;--line:#d3dbe8;--ink:#0f1b30;--muted:#4f5f7a;--dim:#7d8aa3;
+--blue:#1f6fe0;--orange:#d9730d;--red:#d23a3a;--green:#10956a;--purple:#7a4fd6;--land:#e2e8f2;--land2:#d6deeb}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "IBM Plex Sans",system-ui,sans-serif}
+body{overflow-x:clip}
+h1{font-size:22px;margin:0;font-weight:600;line-height:1.2}h2{font-size:19px;margin:0 0 8px;font-weight:600}h3{font-size:16px;margin:12px 0 6px;font-weight:600}
+p{margin:4px 0 10px;max-width:78ch;color:var(--ink)}.muted{color:var(--muted)}.small{font-size:13px;color:var(--muted)}
+.mono,code{font-family:"IBM Plex Mono",monospace;font-size:13px}
+header{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--panel)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;padding:1px 8px;border-radius:10px;border:1px solid;white-space:nowrap}
+.t-obs{color:var(--green);border-color:color-mix(in srgb,var(--green) 50%,transparent)}
+.t-sim{color:var(--blue);border-color:color-mix(in srgb,var(--blue) 50%,transparent)}
+.t-ref{color:var(--purple);border-color:color-mix(in srgb,var(--purple) 50%,transparent)}
+.t-asm{color:var(--orange);border-color:color-mix(in srgb,var(--orange) 50%,transparent)}
+.t-base{color:var(--muted);border-color:var(--line)}
+.t-nyc{color:#e6c35a;border-color:#e6c35a80}
+.wrap{display:grid;grid-template-columns:300px minmax(0,1fr);gap:0;min-height:calc(100vh - 140px)}
+@media(max-width:980px){.wrap{grid-template-columns:minmax(0,1fr)}}
+aside{border-right:1px solid var(--line);padding:14px;background:var(--panel);overflow:auto}
+@media(min-width:981px){aside{position:sticky;top:0;max-height:calc(100vh - 92px)}}
+main{padding:14px 18px 120px}
+fieldset{border:1px solid var(--line);border-radius:10px;padding:8px 10px 10px;margin:0 0 10px}
+legend{font-size:13px;color:var(--muted);padding:0 4px}
+label.row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;min-height:34px}
+select,input[type=number]{font:inherit;font-size:14px;background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:4px 6px;min-height:32px}
+input[type=range]{accent-color:var(--blue)}
+button{font:inherit;font-size:14px;min-height:36px;padding:5px 12px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--blue)}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+button.pri{background:var(--blue);border-color:var(--blue);color:#04122b;font-weight:600}
+button[aria-pressed=true]{background:color-mix(in srgb,var(--blue) 25%,var(--panel2));border-color:var(--blue)}
+.btns{display:flex;flex-wrap:wrap;gap:6px}
+.tabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--line);margin-bottom:12px;scrollbar-width:thin}
+.tabs button{flex:none;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:var(--muted)}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--blue)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:14px}
+@media(max-width:1200px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:12px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.kpi b{display:block;font-size:22px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.kpi span{font-size:12px;color:var(--muted)}
+.map{position:relative;height:min(62vh,560px);min-height:340px;border-radius:12px;overflow:hidden;background:var(--panel2);border:1px solid var(--line)}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.mapctl{position:absolute;left:10px;top:10px;display:flex;flex-direction:column;gap:6px;z-index:2}.mapctl button{width:36px;padding:0}
+.maplegend{position:absolute;left:10px;bottom:8px;font-size:12px;background:color-mix(in srgb,var(--panel) 88%,transparent);padding:4px 8px;border-radius:8px;max-width:calc(100% - 20px)}
+.tip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:13px;max-width:260px;display:none;z-index:4;box-shadow:0 6px 18px #0006}
+.fig{position:relative;height:220px}.fig svg{position:absolute;inset:0;width:100%;height:100%}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:500}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+details{border:1px solid var(--line);border-radius:10px;padding:6px 10px;margin:10px 0;background:var(--panel)}
+summary{cursor:pointer;color:var(--muted);font-size:14px}
+.eq{font-family:"IBM Plex Mono",monospace;font-size:13px;background:var(--panel2);border-radius:6px;padding:6px 8px;margin:6px 0;overflow-x:auto;white-space:pre-wrap}
+.timeline{position:fixed;left:0;right:0;bottom:0;z-index:5;background:color-mix(in srgb,var(--panel) 96%,transparent);border-top:1px solid var(--line);padding:8px 14px;display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,360px);gap:12px;align-items:center}
+@media(max-width:900px){.timeline{grid-template-columns:minmax(0,1fr);padding:6px 10px}.log,.timeline .btns{display:none}}
+.tl-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.clock{font-family:"IBM Plex Mono",monospace;font-size:20px;min-width:5.2em}
+.slider{width:100%}
+.log{max-height:66px;overflow:auto;font-size:12px;border-left:1px solid var(--line);padding-left:10px}
+.log div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.verdict{font-size:12px;font-weight:600;padding:1px 8px;border-radius:10px;display:inline-block}
+.v-yes{background:color-mix(in srgb,var(--green) 22%,transparent);color:var(--green)}
+.v-part{background:color-mix(in srgb,var(--orange) 22%,transparent);color:var(--orange)}
+.v-no{background:color-mix(in srgb,var(--red) 22%,transparent);color:var(--red)}
+.hbar{display:grid;grid-template-columns:11em minmax(0,1fr) 6em;gap:8px;align-items:center;font-size:13px;margin:4px 0}
+.hbar .tr{height:16px;background:var(--panel2);border-radius:4px;overflow:hidden}.hbar .tr i{display:block;height:100%}
+.hbar b{text-align:right;font-weight:500;font-variant-numeric:tabular-nums}
+.demo{position:fixed;right:16px;top:70px;z-index:8;width:min(380px,calc(100vw - 32px));background:var(--panel);border:1px solid var(--blue);border-radius:12px;padding:12px 14px;box-shadow:0 12px 30px #0008}
+.sosnode{cursor:pointer}
+.warn{border-left:3px solid var(--orange);padding-left:8px}
+.loading{padding:40px;font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="root"><div class="loading">Loading the flight data and simulation engine…</div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/htm@3.1.1/dist/htm.umd.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

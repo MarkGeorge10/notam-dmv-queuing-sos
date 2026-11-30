@@ -146,3 +146,65 @@ def test_replay_respects_capacity_and_stop():
     assert out.iloc[0] == pd.Timestamp("2023-01-11 09:00")
     assert out.iloc[1] == pd.Timestamp("2023-01-11 09:02")
     assert out.iloc[2] == pd.Timestamp("2023-01-11 10:00")
+
+
+# ---------------- scenario simulator (H1/H5) ----------------
+import scenario_sim as SS  # noqa: E402
+
+
+def _chain():
+    t0 = pd.Timestamp("2023-01-18 12:00")
+    d = pd.DataFrame({"Tail_Number": ["N1", "N1"], "Reporting_Airline": ["AA", "AA"],
+                      "Origin": ["DCA", "BOS"], "Dest": ["BOS", "DCA"],
+                      "sched": [t0, t0 + pd.Timedelta(minutes=150)], "block": [90.0, 90.0],
+                      "air_var": [0.0, 0.0], "dep_delay": [0.0, 0.0]})
+    return SS.build_chains(d, 30)
+
+
+def test_chain_links_and_turn():
+    d = _chain()
+    assert d.prev.tolist() == [-1, 0] and d["next"].tolist() == [1, -1]
+    assert d.turn.iloc[1] == 30 and d.remaining.tolist() == [1, 0]
+
+
+def test_stop_holds_and_propagates_with_slack():
+    d = _chain()
+    mu = {"DCA": 40, "IAD": 30, "BWI": 30}
+    stop = {"DCA": (pd.Timestamp("2023-01-18 11:30"), pd.Timestamp("2023-01-18 13:00"))}
+    r = SS.simulate(d, mu, 90, stop)
+    assert r.delay.iloc[0] == pytest.approx(60)             # held until the stop ends
+    # arrives BOS 14:30, scheduled next dep 14:30 -> ready 15:00 -> 30 min propagated
+    assert r.delay.iloc[1] == pytest.approx(30)
+    r2 = SS.simulate(d, mu, 90, stop, extra_slack=15)
+    assert r2.delay.iloc[1] == pytest.approx(15)
+
+
+def test_slot_capacity_limits_departures():
+    t0 = pd.Timestamp("2023-01-18 12:00")
+    n = 20
+    d = pd.DataFrame({"Tail_Number": [f"N{i}" for i in range(n)], "Reporting_Airline": "AA", "Origin": "DCA",
+                      "Dest": "BOS", "sched": [t0] * n, "block": 60.0, "air_var": 0.0, "dep_delay": 0.0})
+    r = SS.simulate(SS.build_chains(d, 30), {"DCA": 40, "IAD": 30, "BWI": 30}, 1000, {})
+    assert (r.delay == 0).sum() == 10                        # 40/h -> 10 per 15-min slot
+    assert r.delay.max() == pytest.approx(15)
+
+
+# ---------------- H3 / H4 additions ----------------
+def test_tsa_loader_dmv_only_and_nonnegative():
+    from tsa_throughput import load
+    d = load()
+    assert set(d.airport) == {"DCA", "IAD", "BWI"}
+    assert (d.pax >= 0).all() and d.hour.between(0, 23).all()
+
+
+def test_tsa_national_january_total_matches_official():
+    """Parsed hourly FOIA data vs TSA's published January 2023 total (60,548,344): within 3%."""
+    from tsa_throughput import load
+    a = load(all_airports=True)
+    jan = a[(a.date >= "2023-01-01") & (a.date <= "2023-01-31")].pax.sum()
+    assert abs(jan / 60548344 - 1) < 0.03
+
+
+def test_vtts_central_value():
+    v21 = 0.596 * 45.30 + 0.404 * 79.30
+    assert abs(v21 * 304.702 / 270.970 - 66.39) < 0.05

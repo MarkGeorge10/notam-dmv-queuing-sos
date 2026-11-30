@@ -1,0 +1,5 @@
+scope,TR_hours_after_09:00 (PD-2 def),recovered_at,resilience_loss_R (hours of lost service)
+Regional (all 3),15.0,00:00,3.94
+DCA,15.0,00:00,4.49
+IAD,15.0,00:00,4.74
+BWI,15.0,00:00,4.78

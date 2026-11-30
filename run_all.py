@@ -5,7 +5,8 @@ from pathlib import Path
 
 SRC = Path(__file__).resolve().parent / "src"
 STEPS = [["acquire_bts.py", "--no-download"], ["clean_bts.py"], ["reconstruct_backlog.py"],
-         ["estimate_rates.py"], ["simulate_queue.py"], ["validate_model.py"], ["aircraft_network.py"], ["cost_estimates.py"],
+         ["estimate_rates.py"], ["simulate_queue.py"], ["validate_model.py"], ["aircraft_network.py"], ["scenario_sim.py"], ["cost_estimates.py"],
+         ["tsa_throughput.py"], ["h3_switching.py"], ["h3_switching_model.py"], ["h4_incidence.py"],
          ["downstream_inputs.py"], ["plot_results.py"], ["data_dictionary.py"]]
 
 if __name__ == "__main__":

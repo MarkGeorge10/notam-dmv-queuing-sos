@@ -1,0 +1,10 @@
+airport,n,p05,p10,p25,median,what
+BWI,961.0,40.0,40.0,50.0,55.0,"scheduled turn, all linked legs"
+DCA,1681.0,35.0,40.0,45.0,55.0,"scheduled turn, all linked legs"
+IAD,324.0,45.0,45.0,55.0,67.0,"scheduled turn, all linked legs"
+other,8642.0,33.0,35.0,45.0,55.0,"scheduled turn, all linked legs"
+BWI,16.0,29.8,32.5,39.2,45.5,observed turn when inbound was late (propagation binding)
+DCA,25.0,26.0,26.4,29.0,36.0,observed turn when inbound was late (propagation binding)
+IAD,7.0,23.6,27.2,35.5,44.0,observed turn when inbound was late (propagation binding)
+other,172.0,23.6,27.0,32.0,41.0,observed turn when inbound was late (propagation binding)
+ALL,220.0,24.0,27.0,32.0,41.0,"observed binding turn, all airports"

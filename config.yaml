@@ -74,3 +74,21 @@ costs:                           # ASSUMPTIONS for lodging (no hotel data yet); 
 network:                         # aircraft-rotation network (Sec. 20.10 extension)
   mtt_minutes: 30                # minimum turn time used for the delay decomposition
   mtt_grid: [20, 30, 45]         # sensitivity for the replay
+
+scenarios:                       # H1 / H5 scenario simulator (src/scenario_sim.py)
+  base_day: "2023-01-18"         # normal Wednesday used as the undisturbed schedule
+  start_et: "07:15"
+  durations_min: [60, 105, 180, 240]
+  h5_durations_min: [105, 180]
+
+h3:                              # H3 airport-switching model (src/h3_switching_model.py) - ASSUMPTIONS
+  durations_min: [105, 180, 480]
+  transfer_min: {DCA-IAD: 45, DCA-BWI: 55, BWI-IAD: 70}   # driving time between airports (typical, off-peak)
+  recheck_min: 60                # bag drop + security + boarding buffer at the new airport
+  transfer_factor: 1.0
+  transfer_factor_grid: [1.0, 1.5]
+  min_gain_min: 30               # switch only if it saves at least this much
+  cancel_rate_obs: {DCA: 0.193, IAD: 0.076, BWI: 0.086}   # observed Jan 11 excess cancellation rate (BTS)
+
+h4:                              # H4 cost incidence (src/h4_incidence.py) - ASSUMPTIONS
+  meal_usd_per_displaced_pax: [15, 40]
