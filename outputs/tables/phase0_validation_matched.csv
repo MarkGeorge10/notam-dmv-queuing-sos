@@ -1,0 +1,6 @@
+case,TR_h_after_09:00,excess_DMV_dep_delay_min,note
+"OBSERVED Jan 11 (BTS, operated flights only)",15.5,58663,excess delay from cost_estimates (vs comparison days)
+SIM national pause 07:15 + 105 min (base day 2023-01-18),3.5,11490,"no cancellations, crews stay with aircraft"
+SIM national pause 07:15 + 180 min (base day 2023-01-18),14.75,36975,"no cancellations, crews stay with aircraft"
+SIM national pause 06:00 + 180 min (base day 2023-01-18),15.0,44764,"no cancellations, crews stay with aircraft"
+SIM national pause 06:00 + 240 min (base day 2023-01-18),17.25,75836,"no cancellations, crews stay with aircraft"

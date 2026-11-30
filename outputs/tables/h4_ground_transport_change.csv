@@ -1,0 +1,7 @@
+airport,direction,date,excess_trips,z
+DCA,from_airport,2023-01-11,-248.0,-1.91
+DCA,from_airport,2023-01-12,-217.0,-1.67
+DCA,to_airport,2023-01-11,258.8,1.87
+DCA,to_airport,2023-01-12,385.8,2.79
+IAD,to_airport,2023-01-11,21.0,2.51
+IAD,to_airport,2023-01-12,33.0,3.94

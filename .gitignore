@@ -6,3 +6,6 @@ data/external/*.pdf
 __pycache__/
 .pytest_cache/
 .DS_Store
+
+# TSA FOIA PDFs (JSON extracts are committed)
+data/external/tsa/*.pdf

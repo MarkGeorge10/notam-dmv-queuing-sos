@@ -304,6 +304,184 @@ The minimum turn time (MTT) is 30 minutes, with 20 and 45 tested for sensitivity
 
 **Conclusion.** Recovery from the NOTAM outage was governed by the coupled aircraft network, not by any single airport's departure capacity. This is a direct quantitative demonstration of SoS interdependence. It also points to the design variable worth studying in the agent-based model: **aircraft and crew reassignment rules** during recovery.
 
+
+## 8c. Testing H1 and H5 with a scenario simulator [model]
+
+**Model** (`src/scenario_sim.py`). The simulator starts from a normal day, January 18, 2023 (a Wednesday).
+
+- **Aircraft followed.** It tracks all 679 aircraft that touch DCA, IAD or BWI that day, through all 3,065 of their legs nationwide.
+- **Capacity.** Departure capacity is enforced at each DMV airport (μ) and at the shared Potomac TRACON (C_PCT = 92 departures per hour, the highest combined rate seen on comparison days).
+- **Delay propagation.** Delay passes to the next leg through the minimum turn time.
+- **Check against the normal day.** The undisturbed run reproduces it: simulated mean departure delay 6.6 minutes, observed 6.1.
+- **Scenarios.**
+  - **S1:** departures stop at all three DMV airports.
+  - **S2:** departures stop at one airport.
+  - **S1-national:** the whole network pauses, as on January 11.
+  - All scenarios start at 07:15 ET and last 60–240 minutes.
+- **Not modelled.** No cancellations, crews stay with their aircraft, and no capacity limits outside DMV.
+
+**Check against January 11, without retuning.** S1-national with a 180-minute stop (the departure gap actually observed, about 06:00–09:00) gives:
+
+| | Simulated | Observed |
+|---|---|---|
+| Recovery | 13.5 h | 14–15 h |
+| Excess DMV delay | 37,000 min | 58,700 min |
+| Delay after the restart caused by late inbound aircraft | 88% | — |
+
+The model reproduces the timing well but underestimates the size of the delay, plausibly because crew effects and airline recovery actions are not modelled.
+
+**H1 — shared versus local failure.** Results are in `scenario_h1_h5.csv`. "Excess delay" is DMV departure delay above the normal day; "spread" counts other airports with more than 15 minutes of mean excess delay.
+
+| Stop length | Scenario | Excess delay (min) | R (h) | Spread (airports) |
+|---|---|---|---|---|
+| 105 min | S1, all three airports | 10,370 | 1.43 | 6 |
+| 105 min | S2 at DCA / IAD / BWI | 6,975 / 1,384 / 2,011 | 0.83 / 0.37 / 0.46 | 6 / 0 / 0 |
+| 180 min | S1, all three airports | 32,753 | 2.70 | 50 |
+| 180 min | S2 at DCA / IAD / BWI | 21,145 / 3,906 / 7,696 | 1.72 / 0.48 / 0.67 | 29 / 3 / 8 |
+| 180 min | S1-national | 36,975 | 2.89 | 116 |
+
+S1 is worse than any single-airport event on every measure, so **H1 is supported**. Its stated mechanism, however, is not:
+
+- **The shared PCT adds almost nothing.** S1's excess delay equals the sum of the three S2 runs (10,370 vs 10,370 at 105 min; 32,753 vs 32,747 at 180 min), and raising PCT capacity by 25% changes nothing.
+- **What makes S1 worse** is that three airports are hit at once.
+- **The coupling that matters is the national aircraft network.** The nationwide pause spreads delay to 116 airports.
+
+**H5 — design levers under S1** (recovery time TR in hours after the restart):
+
+| Lever | TR, 105-min stop | TR, 180-min stop | Delay spread to other airports, 180 min |
+|---|---|---|---|
+| Baseline policy | 3.0 | 9.25 | 27,468 min |
+| Schedule slack +15 min | 3.0 | 6.75 | 18,926 |
+| Restart metering (most remaining legs first) | 3.0 | 9.0 | 26,071 |
+| **Slack + metering** | 3.0 | **4.75** | 18,535 |
+| DCA capacity +25% (single airport) | **2.25** | 9.0 | 26,228 |
+| PCT capacity +25% | 3.0 | 9.25 | 27,468 |
+
+**H5 is supported for long disruptions.** At 180 minutes, slack plus metering halves recovery time (9.25 to 4.75 h). Extra capacity at a single airport or at PCT barely helps.
+
+**For short disruptions the result reverses.** At 105 minutes, extra DCA capacity shortens recovery more than slack does (2.25 vs 3.0 h), although slack still cuts the spread to other airports.
+
+Slack has a cost: every turn gets 15 more minutes, which lowers aircraft utilisation. That trade-off is for the Phase 2 cost analysis.
+
+
+## 8d. Testing H3 — do passengers switch airports? [observed + model]
+
+**H3 says** that in a local failure (S2) switching to another DMV airport is a main passenger response and spreads the landside surge. In a shared or national failure (S1/S3) switching does not help, and demand shifts to waiting, rail and driving.
+
+January 11 was a national (S3-type) event, so the observed data test the second branch. The simulator tests the first.
+
+### Observed test: TSA checkpoint counts
+
+**Data.** TSA FOIA hourly checkpoint throughput for every airport, December 25 – February 4 (`data/external/tsa/`).
+
+- **Validation.** The parsed national January total is 59.06 M, against TSA's published 60.55 M (−2.5%; `tsa_validation.csv`).
+- **Control for national swings.** Each airport is compared with its share of national screening on the same day.
+- **Placebo check.** Every statistic is ranked against all ordinary weekdays from January 3 to 27. MLK Day is excluded, and so is January 13, when BWI checkpoint B reported zero.
+
+**1. No measurable switching away from DCA.**
+
+- **Share test.** DCA's share of DMV screening was 34.4% on January 11, against an ordinary-day mean of 33.8% (SD 2.7 pp). The point estimate of passengers moved away from DCA is about zero (−430).
+- **Bound.** The 95% upper bound is about 3,000 passengers, against roughly 4,300 displaced from DCA (`h3_switching_bound.csv`).
+- **Other signals.** Only 2 DCA arrivals were diverted, one of them to BWI. DC taxi trips to IAD rose by 21 (z = 2.5), which is small in absolute terms.
+
+**2. Passengers waited instead — screening was deferred.**
+
+| | Share of the day screened 07:00–10:00, Jan 11 | Ordinary weekdays (range) | Rank of Jan 11 |
+|---|---|---|---|
+| DCA | 16.0% | 17.7–24.7% | lowest of 17 |
+| BWI | 14.2% | 16.9–22.9% | lowest of 17 |
+| IAD | 20.4% | 15.7–21.0% | normal |
+
+- **Deferred screenings.** About 1,000 screenings at DCA and 1,000 at BWI moved out of the ground-stop window into later hours (`h3_screening_timing.csv`). IAD's morning profile, dominated by long-haul banks, did not change.
+- **Ground transport.** Reagan Metro entries were −20% (section 9a), and taxi drop-offs at DCA rose.
+
+**Verdict for S1/S3: supported.** No measurable switching, and a clear shift to waiting.
+
+### Model test: when would switching help? (`h3_switching_model.py`)
+
+**Method.**
+
+- **Simulator.** The H1/H5 tail-chain simulator runs every scenario.
+- **Who is affected.** Every DMV departure delayed more than 60 minutes.
+- **The switching question.** Can its passengers reach another DMV airport and board a flight to the same destination, with spare seats, at least 30 minutes earlier than their own flight?
+- **Seats and loads.** T-100 carrier × route averages give passengers and spare seats.
+- **Transfer time [assumption].** Driving between airports (45–70 min) plus 60 minutes to check in again; a ×1.5 case tests sensitivity.
+- **Cancellations.** The variant with cancellations applies the observed January 11 excess cancellation rate (DCA 19%, IAD 8%, BWI 9%) to the most-delayed flights.
+
+**Results** (share of passengers for whom switching saves time; "same / any" = same carrier / any carrier):
+
+| 180-min stop | No cancellations: all affected | With Jan 11 cancellations: cancelled passengers |
+|---|---|---|
+| S1 shared (DCA+IAD+BWI) | 0.6 / 3.2% | 14.7 / 37.6% |
+| S1 national pause | 0.5 / 3.8% | 13.3 / 31.3% |
+| S2 at DCA | 0.2 / 1.8% | 11.2 / 32.8% |
+| S2 at IAD | 2.3 / 6.5% | 14.7 / 40.4% |
+| S2 at BWI | 0.0 / 1.0% | 26.2 / 48.0% |
+
+**What the model shows.**
+
+- **Delayed flights: switching almost never helps.** Transferring and checking in again takes about 1¾–2 hours, as long as the typical delay itself. In S2 at DCA (180 min), the median delay is 2.1 hours, and only 2% of delayed flights have any earlier alternative, even with unlimited seats. **Time, not seats, is the binding constraint.**
+- **Cancelled passengers: switching helps a minority.** Staying means waiting 7–10 hours for a seat. Switching would help a minority of them (11–26% with the same carrier, 31–48% with any carrier). Results are nearly the same in S1 and S2: S1 helps 3,354 cancelled passengers and the three S2 cases together help 3,385. This is because a stop of three hours or less ends long before the day does, so the other airports recover the same day.
+- **When S1 and S2 separate.** The gap appears only for long outages. With an 8-hour stop, S2 helps 53–67% of cancelled passengers (any carrier), against 42–43% in S1.
+
+**Verdict for S2: not supported as stated.** Switching is a minority response even in a local failure, at most about 16% of all affected passengers for a 3-hour stop. What drives it is **cancellations and outage length**, not whether the failure is local or shared.
+
+**Revise H3 to:** "Switching matters only for cancelled passengers and long outages; for delays of up to about 3 hours, waiting dominates in every scenario."
+
+**Limits.**
+
+- Passenger and seat numbers are monthly averages, not data from the day.
+- Airline waiver rules (same airline, co-terminal airports) are approximated by the same-carrier / any-carrier pair.
+- Passengers' information and fares are not modelled.
+
+## 8e. Testing H4 — who bears the cost? [observed + published + assumption]
+
+**H4 says** that most of the cost falls on passengers and airlines rather than on the organization where the failure began, while ground transportation and hotels gain revenue.
+
+**What changed from the earlier estimate** (`h4_incidence.py`):
+
+1. **Delay is split by phase.** On January 11 the excess delay was almost entirely **gate hold**: 58,666 minutes. Taxi-out was normal (−216 min), and airborne time was 1,604 minutes *shorter* than on comparison days (`h4_delay_phases.csv`). Aircraft held at the gate with engines off incur no fuel or maintenance cost. So gate minutes are priced at A4A 2023 ownership + other ($13.97/min), plus crew in the high case ($46.65/min), instead of the full $100.80 block-minute cost.
+2. **Passenger time uses the USDOT value of travel time for air trips.**
+   - Central: $66.4/h in 2023 $, from the DOT 2023 guidance (personal $45.30, business $79.30 in 2021 $; weights 59.6% / 40.4%; CPI-U).
+   - Range: $50.0–$82.2/h.
+   - The earlier estimate used $47/h, which is effectively a 2015 value.
+3. **Cancelled passengers' waiting time is included.** About 7,164 displaced passengers each wait 7.1–9.4 hours for a seat; the time comes from the rebooking model above.
+4. **Refunds are a transfer from airlines to passengers, not a social cost.** They are reported separately.
+
+| Party | Low | Central | High |
+|---|---|---|---|
+| Airlines (gate hold, net of block-time saving) | $0.64 M | $1.59 M | $2.55 M |
+| Passengers: delay on operated flights | $4.57 M | $6.07 M | $7.51 M |
+| Passengers: cancelled-trip waiting | $2.54 M | $3.92 M | $5.52 M |
+| Passengers: meals and lodging out of pocket [assumption] | $0.15 M | $0.28 M | $0.46 M |
+| **FAA (originating organization)** | **$0** | **$0** | **$0** |
+| **Total social cost** | **$7.9 M** | **$11.9 M** | **$16.0 M** |
+| Transfer: refund exposure (upper bound) | $0 | $1.0 M | $2.0 M |
+
+**Shares:** passengers 84–92%, airlines 8–16%, FAA 0% (`h4_cost_shares.csv`).
+
+- **Why the FAA's share is zero.** It is a rule, not an estimate. DOT's airline commitments on meals, hotels and rebooking apply only to *controllable* disruptions. There is no mechanism through which the FAA compensates airlines or passengers.
+- **Who carried the costs on the day.** Airlines waived change fees, and passengers paid for their own meals and lodging. Contemporary reporting noted that it was unclear who would cover costs when the airline was not at fault.
+- **The airline share is a lower bound.** Crew reassignment, reserve crews and lost revenue on cancelled flights are not observable in public data.
+
+**Did ground transport and hotels gain?** (`h4_ground_transport_change.csv`, observed counts)
+
+| | Jan 11 | Jan 12 |
+|---|---|---|
+| DC taxi, net trips at DCA (drop-offs − pickups vs normal) | +11 (+259 / −248) | +169 (+386 / −217) |
+| DC taxi, drop-offs at IAD | +21 | +33 |
+| Metro entries, Reagan National station | −712 (z = −2.1) | −225 |
+
+- **Ground transport: not supported.** Taxis broke even on the day: extra trips to DCA were offset by lost pickups. Metro lost riders at Reagan. Any gain came on January 12 and was small.
+- **Hotels: untested.** No hotel data are available (STR/AirDNA needed). Lodging remains an assumption of about 570 room-nights.
+
+**Verdict.**
+
+- **First half: supported, now with sources.** Costs fall almost entirely on passengers (about 85–90%), less on airlines, and nothing on the FAA.
+- **Second half: not supported** for taxis and Metro, and untested for hotels.
+
+**Revise H4 to:** "Costs fall on passengers first and airlines second, none on the originating organization; landside operators see a redistribution of trips rather than a net gain."
+
 ## 9. Downstream components: status and scenarios
 
 | Component | Status | Data class |

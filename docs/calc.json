@@ -1,0 +1,4770 @@
+{
+ "data": {
+  "legs": 3065,
+  "tails": 679,
+  "linked": 2303,
+  "first": 762,
+  "dmvDep": 765,
+  "perAp": {
+   "DCA": 412,
+   "IAD": 114,
+   "BWI": 239
+  }
+ },
+ "S2-DCA": {
+  "held": {
+   "DCA": 91
+  },
+  "heldWait": {
+   "DCA": 12578
+  },
+  "slots": {
+   "DCA": [
+    {
+     "slot": "10:15",
+     "cap": 10,
+     "newReady": 2,
+     "served": 10,
+     "backlogAfter": 83,
+     "baseServed": 10
+    },
+    {
+     "slot": "10:30",
+     "cap": 10,
+     "newReady": 3,
+     "served": 10,
+     "backlogAfter": 76,
+     "baseServed": 9
+    },
+    {
+     "slot": "10:45",
+     "cap": 10,
+     "newReady": 4,
+     "served": 10,
+     "backlogAfter": 70,
+     "baseServed": 4
+    },
+    {
+     "slot": "11:00",
+     "cap": 10,
+     "newReady": 5,
+     "served": 10,
+     "backlogAfter": 65,
+     "baseServed": 5
+    },
+    {
+     "slot": "11:15",
+     "cap": 10,
+     "newReady": 1,
+     "served": 10,
+     "backlogAfter": 56,
+     "baseServed": 1
+    },
+    {
+     "slot": "11:30",
+     "cap": 10,
+     "newReady": 6,
+     "served": 10,
+     "backlogAfter": 52,
+     "baseServed": 8
+    },
+    {
+     "slot": "11:45",
+     "cap": 10,
+     "newReady": 6,
+     "served": 10,
+     "backlogAfter": 48,
+     "baseServed": 8
+    },
+    {
+     "slot": "12:00",
+     "cap": 10,
+     "newReady": 4,
+     "served": 10,
+     "backlogAfter": 42,
+     "baseServed": 5
+    },
+    {
+     "slot": "12:15",
+     "cap": 10,
+     "newReady": 4,
+     "served": 10,
+     "backlogAfter": 36,
+     "baseServed": 4
+    },
+    {
+     "slot": "12:30",
+     "cap": 10,
+     "newReady": 3,
+     "served": 10,
+     "backlogAfter": 29,
+     "baseServed": 5
+    },
+    {
+     "slot": "12:45",
+     "cap": 10,
+     "newReady": 4,
+     "served": 10,
+     "backlogAfter": 23,
+     "baseServed": 8
+    },
+    {
+     "slot": "13:00",
+     "cap": 10,
+     "newReady": 5,
+     "served": 10,
+     "backlogAfter": 18,
+     "baseServed": 7
+    },
+    {
+     "slot": "13:15",
+     "cap": 10,
+     "newReady": 2,
+     "served": 10,
+     "backlogAfter": 10,
+     "baseServed": 2
+    },
+    {
+     "slot": "13:30",
+     "cap": 10,
+     "newReady": 3,
+     "served": 10,
+     "backlogAfter": 3,
+     "baseServed": 5
+    },
+    {
+     "slot": "13:45",
+     "cap": 10,
+     "newReady": 8,
+     "served": 10,
+     "backlogAfter": 1,
+     "baseServed": 10
+    },
+    {
+     "slot": "14:00",
+     "cap": 10,
+     "newReady": 6,
+     "served": 7,
+     "backlogAfter": 0,
+     "baseServed": 3
+    },
+    {
+     "slot": "14:15",
+     "cap": 10,
+     "newReady": 4,
+     "served": 4,
+     "backlogAfter": 0,
+     "baseServed": 2
+    },
+    {
+     "slot": "14:30",
+     "cap": 10,
+     "newReady": 3,
+     "served": 3,
+     "backlogAfter": 0,
+     "baseServed": 6
+    },
+    {
+     "slot": "14:45",
+     "cap": 10,
+     "newReady": 8,
+     "served": 8,
+     "backlogAfter": 0,
+     "baseServed": 10
+    },
+    {
+     "slot": "15:00",
+     "cap": 10,
+     "newReady": 8,
+     "served": 8,
+     "backlogAfter": 0,
+     "baseServed": 9
+    }
+   ]
+  },
+  "pct": [
+   {
+    "slot": "10:15",
+    "DCA": 10,
+    "IAD": 2,
+    "BWI": 5,
+    "total": 17
+   },
+   {
+    "slot": "10:30",
+    "DCA": 10,
+    "IAD": 0,
+    "BWI": 6,
+    "total": 16
+   },
+   {
+    "slot": "10:45",
+    "DCA": 10,
+    "IAD": 0,
+    "BWI": 7,
+    "total": 17
+   },
+   {
+    "slot": "11:00",
+    "DCA": 10,
+    "IAD": 1,
+    "BWI": 7,
+    "total": 18
+   },
+   {
+    "slot": "11:15",
+    "DCA": 10,
+    "IAD": 3,
+    "BWI": 4,
+    "total": 17
+   },
+   {
+    "slot": "11:30",
+    "DCA": 10,
+    "IAD": 1,
+    "BWI": 1,
+    "total": 12
+   },
+   {
+    "slot": "11:45",
+    "DCA": 10,
+    "IAD": 1,
+    "BWI": 4,
+    "total": 15
+   },
+   {
+    "slot": "12:00",
+    "DCA": 10,
+    "IAD": 0,
+    "BWI": 4,
+    "total": 14
+   },
+   {
+    "slot": "12:15",
+    "DCA": 10,
+    "IAD": 1,
+    "BWI": 1,
+    "total": 12
+   },
+   {
+    "slot": "12:30",
+    "DCA": 10,
+    "IAD": 6,
+    "BWI": 1,
+    "total": 17
+   },
+   {
+    "slot": "12:45",
+    "DCA": 10,
+    "IAD": 6,
+    "BWI": 4,
+    "total": 20
+   },
+   {
+    "slot": "13:00",
+    "DCA": 10,
+    "IAD": 6,
+    "BWI": 6,
+    "total": 22
+   },
+   {
+    "slot": "13:15",
+    "DCA": 10,
+    "IAD": 1,
+    "BWI": 0,
+    "total": 11
+   },
+   {
+    "slot": "13:30",
+    "DCA": 10,
+    "IAD": 0,
+    "BWI": 2,
+    "total": 12
+   },
+   {
+    "slot": "13:45",
+    "DCA": 10,
+    "IAD": 0,
+    "BWI": 3,
+    "total": 13
+   },
+   {
+    "slot": "14:00",
+    "DCA": 7,
+    "IAD": 1,
+    "BWI": 2,
+    "total": 10
+   }
+  ],
+  "decomp": {
+   "excessDMV": 21145,
+   "queuePart": 15655,
+   "inboundPart": 5490,
+   "excessElsewhereNet": 17428,
+   "excessElsewherePos": 17428
+  },
+  "m": {
+   "TR_h_after_restart": 8.75,
+   "TR_censored": false,
+   "resilience_loss_R_h": 1.72,
+   "excess_DMV_dep_delay_min": 21145,
+   "excess_delay_other_airports_min": 17428,
+   "other_airports_mean_excess_over_15min": 29,
+   "share_after_restart_delay_from_inbound": 0.646
+  },
+  "trRows": [
+   {
+    "t": "09:15",
+    "runMean": 6,
+    "baseMean": 5.6,
+    "excess": 0.4,
+    "ok": true,
+    "P": 0.518
+   },
+   {
+    "t": "09:30",
+    "runMean": 9.9,
+    "baseMean": 8.4,
+    "excess": 1.5,
+    "ok": true,
+    "P": 0.509
+   },
+   {
+    "t": "09:45",
+    "runMean": 15.1,
+    "baseMean": 9.7,
+    "excess": 5.4,
+    "ok": true,
+    "P": 0.484
+   },
+   {
+    "t": "10:00",
+    "runMean": 18.8,
+    "baseMean": 12.2,
+    "excess": 6.6,
+    "ok": true,
+    "P": 0.357
+   },
+   {
+    "t": "10:15",
+    "runMean": 89.6,
+    "baseMean": 7.5,
+    "excess": 82.2,
+    "ok": false,
+    "P": 0.442
+   },
+   {
+    "t": "10:30",
+    "runMean": 100.5,
+    "baseMean": 12,
+    "excess": 88.5,
+    "ok": false,
+    "P": 0.723
+   },
+   {
+    "t": "10:45",
+    "runMean": 93.3,
+    "baseMean": 10.7,
+    "excess": 82.6,
+    "ok": false,
+    "P": 0.981
+   },
+   {
+    "t": "11:00",
+    "runMean": 93.1,
+    "baseMean": 9,
+    "excess": 84.1,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "11:15",
+    "runMean": 88.1,
+    "baseMean": 9.5,
+    "excess": 78.6,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "11:30",
+    "runMean": 93.3,
+    "baseMean": 6.7,
+    "excess": 86.6,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "11:45",
+    "runMean": 98.3,
+    "baseMean": 7.3,
+    "excess": 91,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "12:00",
+    "runMean": 107.4,
+    "baseMean": 14.3,
+    "excess": 93.1,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "12:15",
+    "runMean": 102.2,
+    "baseMean": 16.6,
+    "excess": 85.6,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "12:30",
+    "runMean": 89.7,
+    "baseMean": 11.4,
+    "excess": 78.3,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "12:45",
+    "runMean": 73.1,
+    "baseMean": 10.4,
+    "excess": 62.7,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "13:00",
+    "runMean": 59.8,
+    "baseMean": 4.6,
+    "excess": 55.2,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "13:15",
+    "runMean": 50.4,
+    "baseMean": 1.9,
+    "excess": 48.4,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "13:30",
+    "runMean": 42.1,
+    "baseMean": 2.1,
+    "excess": 40,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "13:45",
+    "runMean": 39.4,
+    "baseMean": 2,
+    "excess": 37.5,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "14:00",
+    "runMean": 30.8,
+    "baseMean": 1.2,
+    "excess": 29.6,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "14:15",
+    "runMean": 34.5,
+    "baseMean": 1,
+    "excess": 33.5,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "14:30",
+    "runMean": 31.3,
+    "baseMean": 1.6,
+    "excess": 29.6,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "14:45",
+    "runMean": 32.3,
+    "baseMean": 1.5,
+    "excess": 30.8,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "15:00",
+    "runMean": 29.4,
+    "baseMean": 1.5,
+    "excess": 27.9,
+    "ok": false,
+    "P": 0.872
+   },
+   {
+    "t": "15:15",
+    "runMean": 22.4,
+    "baseMean": 1.4,
+    "excess": 21,
+    "ok": false,
+    "P": 0.833
+   },
+   {
+    "t": "15:30",
+    "runMean": 21,
+    "baseMean": 1.5,
+    "excess": 19.6,
+    "ok": false,
+    "P": 0.862
+   },
+   {
+    "t": "15:45",
+    "runMean": 18.7,
+    "baseMean": 2.2,
+    "excess": 16.6,
+    "ok": false,
+    "P": 0.9
+   },
+   {
+    "t": "16:00",
+    "runMean": 22,
+    "baseMean": 2.3,
+    "excess": 19.7,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "16:15",
+    "runMean": 23.2,
+    "baseMean": 2.3,
+    "excess": 21,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "16:30",
+    "runMean": 28.3,
+    "baseMean": 3.1,
+    "excess": 25.2,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "16:45",
+    "runMean": 33.4,
+    "baseMean": 4.6,
+    "excess": 28.8,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "17:00",
+    "runMean": 30.6,
+    "baseMean": 11,
+    "excess": 19.6,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "17:15",
+    "runMean": 24.2,
+    "baseMean": 9.6,
+    "excess": 14.5,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "17:30",
+    "runMean": 20.9,
+    "baseMean": 8,
+    "excess": 12.8,
+    "ok": true,
+    "P": 0.934
+   },
+   {
+    "t": "17:45",
+    "runMean": 14.4,
+    "baseMean": 7.5,
+    "excess": 6.9,
+    "ok": true,
+    "P": 0.954
+   },
+   {
+    "t": "18:00",
+    "runMean": 13.1,
+    "baseMean": 4.2,
+    "excess": 8.9,
+    "ok": true,
+    "P": 0.967
+   },
+   {
+    "t": "18:15",
+    "runMean": 17.5,
+    "baseMean": 6,
+    "excess": 11.6,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "18:30",
+    "runMean": 16.9,
+    "baseMean": 5.9,
+    "excess": 10.9,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "18:45",
+    "runMean": 22.5,
+    "baseMean": 6.4,
+    "excess": 16.1,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "19:00",
+    "runMean": 19.2,
+    "baseMean": 4.4,
+    "excess": 14.7,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "19:15",
+    "runMean": 16.4,
+    "baseMean": 3,
+    "excess": 13.3,
+    "ok": true,
+    "P": 0.952
+   },
+   {
+    "t": "19:30",
+    "runMean": 15.9,
+    "baseMean": 5.8,
+    "excess": 10.1,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "19:45",
+    "runMean": 9.9,
+    "baseMean": 4,
+    "excess": 5.9,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "20:00",
+    "runMean": 7.4,
+    "baseMean": 3.3,
+    "excess": 4.1,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "20:15",
+    "runMean": 5.3,
+    "baseMean": 4.4,
+    "excess": 0.9,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "20:30",
+    "runMean": 3.4,
+    "baseMean": 2.5,
+    "excess": 0.9,
+    "ok": true,
+    "P": 0.917
+   },
+   {
+    "t": "20:45",
+    "runMean": 8.1,
+    "baseMean": 6.4,
+    "excess": 1.7,
+    "ok": true,
+    "P": 0.933
+   },
+   {
+    "t": "21:00",
+    "runMean": 15,
+    "baseMean": 11.1,
+    "excess": 3.9,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "21:15",
+    "runMean": 17.2,
+    "baseMean": 9.7,
+    "excess": 7.5,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "21:30",
+    "runMean": 21.5,
+    "baseMean": 12.7,
+    "excess": 8.8,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "21:45",
+    "runMean": 18.2,
+    "baseMean": 9.4,
+    "excess": 8.8,
+    "ok": true,
+    "P": 0.909
+   },
+   {
+    "t": "22:00",
+    "runMean": 10.6,
+    "baseMean": 5.8,
+    "excess": 4.8,
+    "ok": true,
+    "P": 0.629
+   },
+   {
+    "t": "22:15",
+    "runMean": 22.1,
+    "baseMean": 21.2,
+    "excess": 0.9,
+    "ok": true,
+    "P": 0.897
+   },
+   {
+    "t": "22:30",
+    "runMean": 21.7,
+    "baseMean": 18.4,
+    "excess": 3.3,
+    "ok": true,
+    "P": 0.958
+   },
+   {
+    "t": "22:45",
+    "runMean": 24.3,
+    "baseMean": 19.3,
+    "excess": 5.1,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "23:00",
+    "runMean": 31.3,
+    "baseMean": 24.9,
+    "excess": 6.3,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "23:15",
+    "runMean": 30.2,
+    "baseMean": 17,
+    "excess": 13.1,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "23:30",
+    "runMean": 44.3,
+    "baseMean": 30.4,
+    "excess": 13.9,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "23:45",
+    "runMean": 44.9,
+    "baseMean": 42,
+    "excess": 2.9,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "00:00 +1",
+    "runMean": 53,
+    "baseMean": 79,
+    "excess": -26,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "00:15 +1",
+    "runMean": 50,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "00:30 +1",
+    "runMean": 50,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "00:45 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "01:00 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "01:15 +1",
+    "runMean": 187,
+    "baseMean": 187,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "01:30 +1",
+    "runMean": 187,
+    "baseMean": 187,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "01:45 +1",
+    "runMean": 187,
+    "baseMean": 187,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "02:00 +1",
+    "runMean": 187,
+    "baseMean": 187,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "02:15 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "02:30 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "02:45 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "03:00 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "03:15 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "03:30 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "03:45 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "04:00 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   }
+  ],
+  "trAt": "19:00",
+  "R": {
+   "points": 48,
+   "sum1mP": 6.864,
+   "R": 1.72
+  },
+  "affTop": [
+   {
+    "a": "IND",
+    "sum": 511,
+    "n": 31,
+    "mean": 16.5
+   },
+   {
+    "a": "MCI",
+    "sum": 421,
+    "n": 27,
+    "mean": 15.6
+   },
+   {
+    "a": "BDL",
+    "sum": 421,
+    "n": 24,
+    "mean": 17.5
+   },
+   {
+    "a": "PBI",
+    "sum": 326,
+    "n": 15,
+    "mean": 21.7
+   },
+   {
+    "a": "JAX",
+    "sum": 288,
+    "n": 16,
+    "mean": 18
+   },
+   {
+    "a": "HSV",
+    "sum": 282,
+    "n": 4,
+    "mean": 70.5
+   },
+   {
+    "a": "CHS",
+    "sum": 259,
+    "n": 16,
+    "mean": 16.2
+   },
+   {
+    "a": "GSP",
+    "sum": 240,
+    "n": 8,
+    "mean": 30
+   }
+  ],
+  "affCount": 29,
+  "chain": [
+   {
+    "leg": "DCA→BDL",
+    "tail": "N702PS",
+    "car": "OH",
+    "sched": "07:22",
+    "own": 0,
+    "schedTurn": 45,
+    "turn": 30,
+    "prevArr": "06:47",
+    "inboundReady": "07:17",
+    "ready": "07:22",
+    "dep": "10:15",
+    "block": 83,
+    "air": 5,
+    "arr": "11:43",
+    "delay": 173,
+    "baseDelay": 0,
+    "excess": 173,
+    "waitIn": 0,
+    "waitQ": 173
+   },
+   {
+    "leg": "BDL→DCA",
+    "tail": "N702PS",
+    "car": "OH",
+    "sched": "09:19",
+    "own": 0,
+    "schedTurn": 34,
+    "turn": 30,
+    "prevArr": "11:43",
+    "inboundReady": "12:13",
+    "ready": "12:13",
+    "dep": "12:13",
+    "block": 101,
+    "air": -14,
+    "arr": "13:40",
+    "delay": 174,
+    "baseDelay": 1,
+    "excess": 173,
+    "waitIn": 174,
+    "waitQ": 0
+   },
+   {
+    "leg": "DCA→BDL",
+    "tail": "N702PS",
+    "car": "OH",
+    "sched": "11:44",
+    "own": 0,
+    "schedTurn": 44,
+    "turn": 30,
+    "prevArr": "13:40",
+    "inboundReady": "14:10",
+    "ready": "14:10",
+    "dep": "14:10",
+    "block": 81,
+    "air": -1,
+    "arr": "15:30",
+    "delay": 146,
+    "baseDelay": 0,
+    "excess": 146,
+    "waitIn": 146,
+    "waitQ": 0
+   },
+   {
+    "leg": "BDL→DCA",
+    "tail": "N702PS",
+    "car": "OH",
+    "sched": "13:37",
+    "own": 0,
+    "schedTurn": 32,
+    "turn": 30,
+    "prevArr": "15:30",
+    "inboundReady": "16:00",
+    "ready": "16:00",
+    "dep": "16:00",
+    "block": 94,
+    "air": 6,
+    "arr": "17:40",
+    "delay": 143,
+    "baseDelay": 0,
+    "excess": 143,
+    "waitIn": 143,
+    "waitQ": 0
+   },
+   {
+    "leg": "DCA→HSV",
+    "tail": "N702PS",
+    "car": "OH",
+    "sched": "15:59",
+    "own": 0,
+    "schedTurn": 48,
+    "turn": 30,
+    "prevArr": "17:40",
+    "inboundReady": "18:10",
+    "ready": "18:10",
+    "dep": "18:10",
+    "block": 134,
+    "air": -7,
+    "arr": "20:17",
+    "delay": 131,
+    "baseDelay": 0,
+    "excess": 131,
+    "waitIn": 131,
+    "waitQ": 0
+   },
+   {
+    "leg": "HSV→DCA",
+    "tail": "N702PS",
+    "car": "OH",
+    "sched": "18:46",
+    "own": 0,
+    "schedTurn": 33,
+    "turn": 30,
+    "prevArr": "20:17",
+    "inboundReady": "20:47",
+    "ready": "20:47",
+    "dep": "20:47",
+    "block": 113,
+    "air": -5,
+    "arr": "22:35",
+    "delay": 121,
+    "baseDelay": 0,
+    "excess": 121,
+    "waitIn": 121,
+    "waitQ": 0
+   },
+   {
+    "leg": "DCA→RDU",
+    "tail": "N702PS",
+    "car": "OH",
+    "sched": "22:00",
+    "own": 0,
+    "schedTurn": 81,
+    "turn": 30,
+    "prevArr": "22:35",
+    "inboundReady": "23:05",
+    "ready": "23:05",
+    "dep": "23:05",
+    "block": 79,
+    "air": -8,
+    "arr": "00:16 +1",
+    "delay": 65,
+    "baseDelay": 0,
+    "excess": 65,
+    "waitIn": 65,
+    "waitQ": 0
+   }
+  ]
+ },
+ "S2-IAD": {
+  "held": {
+   "IAD": 29
+  },
+  "heldWait": {
+   "IAD": 3649
+  },
+  "slots": {
+   "IAD": [
+    {
+     "slot": "10:15",
+     "cap": 6,
+     "newReady": 2,
+     "served": 6,
+     "backlogAfter": 25,
+     "baseServed": 2
+    },
+    {
+     "slot": "10:30",
+     "cap": 6,
+     "newReady": 0,
+     "served": 6,
+     "backlogAfter": 19,
+     "baseServed": 0
+    },
+    {
+     "slot": "10:45",
+     "cap": 6,
+     "newReady": 0,
+     "served": 6,
+     "backlogAfter": 13,
+     "baseServed": 0
+    },
+    {
+     "slot": "11:00",
+     "cap": 6,
+     "newReady": 1,
+     "served": 6,
+     "backlogAfter": 8,
+     "baseServed": 1
+    },
+    {
+     "slot": "11:15",
+     "cap": 6,
+     "newReady": 3,
+     "served": 6,
+     "backlogAfter": 5,
+     "baseServed": 3
+    },
+    {
+     "slot": "11:30",
+     "cap": 6,
+     "newReady": 1,
+     "served": 6,
+     "backlogAfter": 0,
+     "baseServed": 1
+    },
+    {
+     "slot": "11:45",
+     "cap": 6,
+     "newReady": 1,
+     "served": 1,
+     "backlogAfter": 0,
+     "baseServed": 1
+    },
+    {
+     "slot": "12:00",
+     "cap": 6,
+     "newReady": 0,
+     "served": 0,
+     "backlogAfter": 0,
+     "baseServed": 0
+    },
+    {
+     "slot": "12:15",
+     "cap": 6,
+     "newReady": 1,
+     "served": 1,
+     "backlogAfter": 0,
+     "baseServed": 1
+    },
+    {
+     "slot": "12:30",
+     "cap": 6,
+     "newReady": 10,
+     "served": 6,
+     "backlogAfter": 4,
+     "baseServed": 6
+    },
+    {
+     "slot": "12:45",
+     "cap": 6,
+     "newReady": 4,
+     "served": 6,
+     "backlogAfter": 2,
+     "baseServed": 6
+    },
+    {
+     "slot": "13:00",
+     "cap": 6,
+     "newReady": 4,
+     "served": 6,
+     "backlogAfter": 0,
+     "baseServed": 6
+    },
+    {
+     "slot": "13:15",
+     "cap": 6,
+     "newReady": 0,
+     "served": 0,
+     "backlogAfter": 0,
+     "baseServed": 1
+    },
+    {
+     "slot": "13:30",
+     "cap": 6,
+     "newReady": 0,
+     "served": 0,
+     "backlogAfter": 0,
+     "baseServed": 0
+    },
+    {
+     "slot": "13:45",
+     "cap": 6,
+     "newReady": 1,
+     "served": 1,
+     "backlogAfter": 0,
+     "baseServed": 0
+    },
+    {
+     "slot": "14:00",
+     "cap": 6,
+     "newReady": 1,
+     "served": 1,
+     "backlogAfter": 0,
+     "baseServed": 1
+    },
+    {
+     "slot": "14:15",
+     "cap": 6,
+     "newReady": 0,
+     "served": 0,
+     "backlogAfter": 0,
+     "baseServed": 0
+    },
+    {
+     "slot": "14:30",
+     "cap": 6,
+     "newReady": 0,
+     "served": 0,
+     "backlogAfter": 0,
+     "baseServed": 0
+    },
+    {
+     "slot": "14:45",
+     "cap": 6,
+     "newReady": 1,
+     "served": 1,
+     "backlogAfter": 0,
+     "baseServed": 1
+    },
+    {
+     "slot": "15:00",
+     "cap": 6,
+     "newReady": 0,
+     "served": 0,
+     "backlogAfter": 0,
+     "baseServed": 0
+    }
+   ]
+  },
+  "pct": [
+   {
+    "slot": "10:15",
+    "DCA": 10,
+    "IAD": 6,
+    "BWI": 5,
+    "total": 21
+   },
+   {
+    "slot": "10:30",
+    "DCA": 9,
+    "IAD": 6,
+    "BWI": 6,
+    "total": 21
+   },
+   {
+    "slot": "10:45",
+    "DCA": 4,
+    "IAD": 6,
+    "BWI": 7,
+    "total": 17
+   },
+   {
+    "slot": "11:00",
+    "DCA": 5,
+    "IAD": 6,
+    "BWI": 7,
+    "total": 18
+   },
+   {
+    "slot": "11:15",
+    "DCA": 1,
+    "IAD": 6,
+    "BWI": 4,
+    "total": 11
+   },
+   {
+    "slot": "11:30",
+    "DCA": 8,
+    "IAD": 6,
+    "BWI": 1,
+    "total": 15
+   },
+   {
+    "slot": "11:45",
+    "DCA": 8,
+    "IAD": 1,
+    "BWI": 4,
+    "total": 13
+   },
+   {
+    "slot": "12:00",
+    "DCA": 5,
+    "IAD": 0,
+    "BWI": 4,
+    "total": 9
+   },
+   {
+    "slot": "12:15",
+    "DCA": 4,
+    "IAD": 1,
+    "BWI": 1,
+    "total": 6
+   },
+   {
+    "slot": "12:30",
+    "DCA": 5,
+    "IAD": 6,
+    "BWI": 1,
+    "total": 12
+   },
+   {
+    "slot": "12:45",
+    "DCA": 8,
+    "IAD": 6,
+    "BWI": 4,
+    "total": 18
+   },
+   {
+    "slot": "13:00",
+    "DCA": 7,
+    "IAD": 6,
+    "BWI": 6,
+    "total": 19
+   },
+   {
+    "slot": "13:15",
+    "DCA": 2,
+    "IAD": 0,
+    "BWI": 0,
+    "total": 2
+   },
+   {
+    "slot": "13:30",
+    "DCA": 5,
+    "IAD": 0,
+    "BWI": 2,
+    "total": 7
+   },
+   {
+    "slot": "13:45",
+    "DCA": 10,
+    "IAD": 1,
+    "BWI": 3,
+    "total": 14
+   },
+   {
+    "slot": "14:00",
+    "DCA": 3,
+    "IAD": 1,
+    "BWI": 2,
+    "total": 6
+   }
+  ],
+  "decomp": {
+   "excessDMV": 3906,
+   "queuePart": 3677,
+   "inboundPart": 229,
+   "excessElsewhereNet": 2520,
+   "excessElsewherePos": 2520
+  },
+  "m": {
+   "TR_h_after_restart": 2,
+   "TR_censored": false,
+   "resilience_loss_R_h": 0.48,
+   "excess_DMV_dep_delay_min": 3906,
+   "excess_delay_other_airports_min": 2520,
+   "other_airports_mean_excess_over_15min": 3,
+   "share_after_restart_delay_from_inbound": 0.769
+  },
+  "trRows": [
+   {
+    "t": "09:15",
+    "runMean": 6,
+    "baseMean": 5.6,
+    "excess": 0.4,
+    "ok": true,
+    "P": 0.651
+   },
+   {
+    "t": "09:30",
+    "runMean": 8.8,
+    "baseMean": 8.4,
+    "excess": 0.4,
+    "ok": true,
+    "P": 0.855
+   },
+   {
+    "t": "09:45",
+    "runMean": 10.2,
+    "baseMean": 9.7,
+    "excess": 0.5,
+    "ok": true,
+    "P": 0.903
+   },
+   {
+    "t": "10:00",
+    "runMean": 13.4,
+    "baseMean": 12.2,
+    "excess": 1.3,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "10:15",
+    "runMean": 25.3,
+    "baseMean": 7.5,
+    "excess": 17.8,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "10:30",
+    "runMean": 36.6,
+    "baseMean": 12,
+    "excess": 24.5,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "10:45",
+    "runMean": 40.8,
+    "baseMean": 10.7,
+    "excess": 30.1,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "11:00",
+    "runMean": 44.2,
+    "baseMean": 9,
+    "excess": 35.2,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "11:15",
+    "runMean": 47.3,
+    "baseMean": 9.5,
+    "excess": 37.8,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "11:30",
+    "runMean": 45.9,
+    "baseMean": 6.7,
+    "excess": 39.2,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "11:45",
+    "runMean": 36.7,
+    "baseMean": 7.3,
+    "excess": 29.3,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "12:00",
+    "runMean": 30.3,
+    "baseMean": 14.3,
+    "excess": 16,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "12:15",
+    "runMean": 21.2,
+    "baseMean": 16.6,
+    "excess": 4.6,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "12:30",
+    "runMean": 11.4,
+    "baseMean": 11.4,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "12:45",
+    "runMean": 10.2,
+    "baseMean": 10.4,
+    "excess": -0.2,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "13:00",
+    "runMean": 4.3,
+    "baseMean": 4.6,
+    "excess": -0.4,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "13:15",
+    "runMean": 1.3,
+    "baseMean": 1.9,
+    "excess": -0.6,
+    "ok": true,
+    "P": 0.981
+   },
+   {
+    "t": "13:30",
+    "runMean": 1.5,
+    "baseMean": 2.1,
+    "excess": -0.7,
+    "ok": true,
+    "P": 0.979
+   },
+   {
+    "t": "13:45",
+    "runMean": 1.4,
+    "baseMean": 2,
+    "excess": -0.6,
+    "ok": true,
+    "P": 0.974
+   },
+   {
+    "t": "14:00",
+    "runMean": 3.3,
+    "baseMean": 1.2,
+    "excess": 2.1,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "14:15",
+    "runMean": 3.8,
+    "baseMean": 1,
+    "excess": 2.8,
+    "ok": true,
+    "P": 0.967
+   },
+   {
+    "t": "14:30",
+    "runMean": 4.2,
+    "baseMean": 1.6,
+    "excess": 2.5,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "14:45",
+    "runMean": 4,
+    "baseMean": 1.5,
+    "excess": 2.5,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "15:00",
+    "runMean": 1.5,
+    "baseMean": 1.5,
+    "excess": 0,
+    "ok": true,
+    "P": 0.974
+   },
+   {
+    "t": "15:15",
+    "runMean": 1.4,
+    "baseMean": 1.4,
+    "excess": 0,
+    "ok": true,
+    "P": 0.938
+   },
+   {
+    "t": "15:30",
+    "runMean": 1.5,
+    "baseMean": 1.5,
+    "excess": 0,
+    "ok": true,
+    "P": 0.966
+   },
+   {
+    "t": "15:45",
+    "runMean": 2.2,
+    "baseMean": 2.2,
+    "excess": 0,
+    "ok": true,
+    "P": 0.967
+   },
+   {
+    "t": "16:00",
+    "runMean": 2.3,
+    "baseMean": 2.3,
+    "excess": 0,
+    "ok": true,
+    "P": 0.939
+   },
+   {
+    "t": "16:15",
+    "runMean": 2.3,
+    "baseMean": 2.3,
+    "excess": 0,
+    "ok": true,
+    "P": 0.977
+   },
+   {
+    "t": "16:30",
+    "runMean": 3.1,
+    "baseMean": 3.1,
+    "excess": 0,
+    "ok": true,
+    "P": 0.903
+   },
+   {
+    "t": "16:45",
+    "runMean": 4.6,
+    "baseMean": 4.6,
+    "excess": 0,
+    "ok": true,
+    "P": 0.886
+   },
+   {
+    "t": "17:00",
+    "runMean": 11,
+    "baseMean": 11,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "17:15",
+    "runMean": 9.8,
+    "baseMean": 9.6,
+    "excess": 0.2,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "17:30",
+    "runMean": 8.2,
+    "baseMean": 8,
+    "excess": 0.1,
+    "ok": true,
+    "P": 0.984
+   },
+   {
+    "t": "17:45",
+    "runMean": 7.5,
+    "baseMean": 7.5,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "18:00",
+    "runMean": 4.1,
+    "baseMean": 4.2,
+    "excess": -0.1,
+    "ok": true,
+    "P": 0.933
+   },
+   {
+    "t": "18:15",
+    "runMean": 5.9,
+    "baseMean": 6,
+    "excess": -0.1,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "18:30",
+    "runMean": 6.9,
+    "baseMean": 5.9,
+    "excess": 1,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "18:45",
+    "runMean": 9.7,
+    "baseMean": 6.4,
+    "excess": 3.3,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "19:00",
+    "runMean": 7.7,
+    "baseMean": 4.4,
+    "excess": 3.2,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "19:15",
+    "runMean": 6.6,
+    "baseMean": 3,
+    "excess": 3.6,
+    "ok": true,
+    "P": 0.905
+   },
+   {
+    "t": "19:30",
+    "runMean": 7.7,
+    "baseMean": 5.8,
+    "excess": 1.9,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "19:45",
+    "runMean": 4,
+    "baseMean": 4,
+    "excess": 0,
+    "ok": true,
+    "P": 0.957
+   },
+   {
+    "t": "20:00",
+    "runMean": 3.3,
+    "baseMean": 3.3,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "20:15",
+    "runMean": 4.4,
+    "baseMean": 4.4,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "20:30",
+    "runMean": 2.5,
+    "baseMean": 2.5,
+    "excess": 0,
+    "ok": true,
+    "P": 0.979
+   },
+   {
+    "t": "20:45",
+    "runMean": 6.4,
+    "baseMean": 6.4,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "21:00",
+    "runMean": 11.1,
+    "baseMean": 11.1,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "21:15",
+    "runMean": 9.7,
+    "baseMean": 9.7,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "21:30",
+    "runMean": 12.7,
+    "baseMean": 12.7,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "21:45",
+    "runMean": 9.4,
+    "baseMean": 9.4,
+    "excess": 0,
+    "ok": true,
+    "P": 0.727
+   },
+   {
+    "t": "22:00",
+    "runMean": 5.8,
+    "baseMean": 5.8,
+    "excess": 0,
+    "ok": true,
+    "P": 0.6
+   },
+   {
+    "t": "22:15",
+    "runMean": 21.2,
+    "baseMean": 21.2,
+    "excess": 0,
+    "ok": true,
+    "P": 0.897
+   },
+   {
+    "t": "22:30",
+    "runMean": 18.4,
+    "baseMean": 18.4,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "22:45",
+    "runMean": 19.3,
+    "baseMean": 19.3,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "23:00",
+    "runMean": 24.9,
+    "baseMean": 24.9,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "23:15",
+    "runMean": 17,
+    "baseMean": 17,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "23:30",
+    "runMean": 30.4,
+    "baseMean": 30.4,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "23:45",
+    "runMean": 42,
+    "baseMean": 42,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "00:00 +1",
+    "runMean": 79,
+    "baseMean": 79,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "00:15 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "00:30 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "00:45 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "01:00 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "01:15 +1",
+    "runMean": 187,
+    "baseMean": 187,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "01:30 +1",
+    "runMean": 187,
+    "baseMean": 187,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "01:45 +1",
+    "runMean": 187,
+    "baseMean": 187,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "02:00 +1",
+    "runMean": 187,
+    "baseMean": 187,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "02:15 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "02:30 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "02:45 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "03:00 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "03:15 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "03:30 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "03:45 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "04:00 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   }
+  ],
+  "trAt": "12:15",
+  "R": {
+   "points": 21,
+   "sum1mP": 1.936,
+   "R": 0.48
+  },
+  "affTop": [
+   {
+    "a": "SBA",
+    "sum": 85,
+    "n": 1,
+    "mean": 85
+   },
+   {
+    "a": "STT",
+    "sum": 75,
+    "n": 3,
+    "mean": 25
+   },
+   {
+    "a": "HNL",
+    "sum": 49,
+    "n": 2,
+    "mean": 24.5
+   }
+  ],
+  "affCount": 3,
+  "chain": [
+   {
+    "leg": "IAD→PIT",
+    "tail": "N723YX",
+    "car": "YX",
+    "sched": "08:46",
+    "own": 0,
+    "schedTurn": 77,
+    "turn": 30,
+    "prevArr": "07:25",
+    "inboundReady": "07:55",
+    "ready": "08:46",
+    "dep": "11:00",
+    "block": 66,
+    "air": -7,
+    "arr": "11:59",
+    "delay": 134,
+    "baseDelay": 14,
+    "excess": 120,
+    "waitIn": 0,
+    "waitQ": 134
+   },
+   {
+    "leg": "PIT→IAD",
+    "tail": "N723YX",
+    "car": "YX",
+    "sched": "10:33",
+    "own": 0,
+    "schedTurn": 41,
+    "turn": 30,
+    "prevArr": "11:59",
+    "inboundReady": "12:29",
+    "ready": "12:29",
+    "dep": "12:29",
+    "block": 64,
+    "air": -5,
+    "arr": "13:28",
+    "delay": 116,
+    "baseDelay": 0,
+    "excess": 116,
+    "waitIn": 116,
+    "waitQ": 0
+   },
+   {
+    "leg": "IAD→IND",
+    "tail": "N723YX",
+    "car": "YX",
+    "sched": "12:35",
+    "own": 0,
+    "schedTurn": 58,
+    "turn": 30,
+    "prevArr": "13:28",
+    "inboundReady": "13:58",
+    "ready": "13:58",
+    "dep": "13:58",
+    "block": 110,
+    "air": -2,
+    "arr": "15:46",
+    "delay": 83,
+    "baseDelay": 0,
+    "excess": 83,
+    "waitIn": 83,
+    "waitQ": 0
+   },
+   {
+    "leg": "IND→EWR",
+    "tail": "N723YX",
+    "car": "YX",
+    "sched": "15:06",
+    "own": 0,
+    "schedTurn": 41,
+    "turn": 30,
+    "prevArr": "15:46",
+    "inboundReady": "16:16",
+    "ready": "16:16",
+    "dep": "16:16",
+    "block": 129,
+    "air": -5,
+    "arr": "18:20",
+    "delay": 70,
+    "baseDelay": 0,
+    "excess": 70,
+    "waitIn": 70,
+    "waitQ": 0
+   },
+   {
+    "leg": "EWR→PIT",
+    "tail": "N723YX",
+    "car": "YX",
+    "sched": "18:07",
+    "own": 0,
+    "schedTurn": 52,
+    "turn": 30,
+    "prevArr": "18:20",
+    "inboundReady": "18:50",
+    "ready": "18:50",
+    "dep": "18:50",
+    "block": 98,
+    "air": -10,
+    "arr": "20:18",
+    "delay": 43,
+    "baseDelay": 0,
+    "excess": 43,
+    "waitIn": 43,
+    "waitQ": 0
+   }
+  ]
+ },
+ "S2-BWI": {
+  "held": {
+   "BWI": 35
+  },
+  "heldWait": {
+   "BWI": 4622
+  },
+  "slots": {
+   "BWI": [
+    {
+     "slot": "10:15",
+     "cap": 7,
+     "newReady": 5,
+     "served": 7,
+     "backlogAfter": 33,
+     "baseServed": 5
+    },
+    {
+     "slot": "10:30",
+     "cap": 7,
+     "newReady": 6,
+     "served": 7,
+     "backlogAfter": 32,
+     "baseServed": 6
+    },
+    {
+     "slot": "10:45",
+     "cap": 7,
+     "newReady": 12,
+     "served": 7,
+     "backlogAfter": 37,
+     "baseServed": 7
+    },
+    {
+     "slot": "11:00",
+     "cap": 7,
+     "newReady": 5,
+     "served": 7,
+     "backlogAfter": 35,
+     "baseServed": 7
+    },
+    {
+     "slot": "11:15",
+     "cap": 7,
+     "newReady": 1,
+     "served": 7,
+     "backlogAfter": 29,
+     "baseServed": 4
+    },
+    {
+     "slot": "11:30",
+     "cap": 7,
+     "newReady": 1,
+     "served": 7,
+     "backlogAfter": 23,
+     "baseServed": 1
+    },
+    {
+     "slot": "11:45",
+     "cap": 7,
+     "newReady": 4,
+     "served": 7,
+     "backlogAfter": 20,
+     "baseServed": 4
+    },
+    {
+     "slot": "12:00",
+     "cap": 7,
+     "newReady": 4,
+     "served": 7,
+     "backlogAfter": 17,
+     "baseServed": 4
+    },
+    {
+     "slot": "12:15",
+     "cap": 7,
+     "newReady": 1,
+     "served": 7,
+     "backlogAfter": 11,
+     "baseServed": 1
+    },
+    {
+     "slot": "12:30",
+     "cap": 7,
+     "newReady": 1,
+     "served": 7,
+     "backlogAfter": 5,
+     "baseServed": 1
+    },
+    {
+     "slot": "12:45",
+     "cap": 7,
+     "newReady": 4,
+     "served": 7,
+     "backlogAfter": 2,
+     "baseServed": 4
+    },
+    {
+     "slot": "13:00",
+     "cap": 7,
+     "newReady": 5,
+     "served": 7,
+     "backlogAfter": 0,
+     "baseServed": 6
+    },
+    {
+     "slot": "13:15",
+     "cap": 7,
+     "newReady": 0,
+     "served": 0,
+     "backlogAfter": 0,
+     "baseServed": 0
+    },
+    {
+     "slot": "13:30",
+     "cap": 7,
+     "newReady": 2,
+     "served": 2,
+     "backlogAfter": 0,
+     "baseServed": 2
+    },
+    {
+     "slot": "13:45",
+     "cap": 7,
+     "newReady": 1,
+     "served": 1,
+     "backlogAfter": 0,
+     "baseServed": 3
+    },
+    {
+     "slot": "14:00",
+     "cap": 7,
+     "newReady": 2,
+     "served": 2,
+     "backlogAfter": 0,
+     "baseServed": 2
+    },
+    {
+     "slot": "14:15",
+     "cap": 7,
+     "newReady": 3,
+     "served": 3,
+     "backlogAfter": 0,
+     "baseServed": 3
+    },
+    {
+     "slot": "14:30",
+     "cap": 7,
+     "newReady": 2,
+     "served": 2,
+     "backlogAfter": 0,
+     "baseServed": 2
+    },
+    {
+     "slot": "14:45",
+     "cap": 7,
+     "newReady": 2,
+     "served": 2,
+     "backlogAfter": 0,
+     "baseServed": 3
+    },
+    {
+     "slot": "15:00",
+     "cap": 7,
+     "newReady": 9,
+     "served": 7,
+     "backlogAfter": 2,
+     "baseServed": 7
+    }
+   ]
+  },
+  "pct": [
+   {
+    "slot": "10:15",
+    "DCA": 10,
+    "IAD": 2,
+    "BWI": 7,
+    "total": 19
+   },
+   {
+    "slot": "10:30",
+    "DCA": 9,
+    "IAD": 0,
+    "BWI": 7,
+    "total": 16
+   },
+   {
+    "slot": "10:45",
+    "DCA": 4,
+    "IAD": 0,
+    "BWI": 7,
+    "total": 11
+   },
+   {
+    "slot": "11:00",
+    "DCA": 5,
+    "IAD": 1,
+    "BWI": 7,
+    "total": 13
+   },
+   {
+    "slot": "11:15",
+    "DCA": 1,
+    "IAD": 3,
+    "BWI": 7,
+    "total": 11
+   },
+   {
+    "slot": "11:30",
+    "DCA": 8,
+    "IAD": 1,
+    "BWI": 7,
+    "total": 16
+   },
+   {
+    "slot": "11:45",
+    "DCA": 8,
+    "IAD": 1,
+    "BWI": 7,
+    "total": 16
+   },
+   {
+    "slot": "12:00",
+    "DCA": 5,
+    "IAD": 0,
+    "BWI": 7,
+    "total": 12
+   },
+   {
+    "slot": "12:15",
+    "DCA": 4,
+    "IAD": 1,
+    "BWI": 7,
+    "total": 12
+   },
+   {
+    "slot": "12:30",
+    "DCA": 5,
+    "IAD": 6,
+    "BWI": 7,
+    "total": 18
+   },
+   {
+    "slot": "12:45",
+    "DCA": 8,
+    "IAD": 6,
+    "BWI": 7,
+    "total": 21
+   },
+   {
+    "slot": "13:00",
+    "DCA": 7,
+    "IAD": 6,
+    "BWI": 7,
+    "total": 20
+   },
+   {
+    "slot": "13:15",
+    "DCA": 2,
+    "IAD": 1,
+    "BWI": 0,
+    "total": 3
+   },
+   {
+    "slot": "13:30",
+    "DCA": 5,
+    "IAD": 0,
+    "BWI": 2,
+    "total": 7
+   },
+   {
+    "slot": "13:45",
+    "DCA": 10,
+    "IAD": 0,
+    "BWI": 1,
+    "total": 11
+   },
+   {
+    "slot": "14:00",
+    "DCA": 3,
+    "IAD": 1,
+    "BWI": 2,
+    "total": 6
+   }
+  ],
+  "decomp": {
+   "excessDMV": 7696,
+   "queuePart": 6945,
+   "inboundPart": 751,
+   "excessElsewhereNet": 7520,
+   "excessElsewherePos": 7520
+  },
+  "m": {
+   "TR_h_after_restart": 2.75,
+   "TR_censored": false,
+   "resilience_loss_R_h": 0.67,
+   "excess_DMV_dep_delay_min": 7696,
+   "excess_delay_other_airports_min": 7520,
+   "other_airports_mean_excess_over_15min": 8,
+   "share_after_restart_delay_from_inbound": 0.388
+  },
+  "trRows": [
+   {
+    "t": "09:15",
+    "runMean": 4.9,
+    "baseMean": 5.6,
+    "excess": -0.7,
+    "ok": true,
+    "P": 0.687
+   },
+   {
+    "t": "09:30",
+    "runMean": 6.9,
+    "baseMean": 8.4,
+    "excess": -1.4,
+    "ok": true,
+    "P": 0.782
+   },
+   {
+    "t": "09:45",
+    "runMean": 5.9,
+    "baseMean": 9.7,
+    "excess": -3.8,
+    "ok": true,
+    "P": 0.806
+   },
+   {
+    "t": "10:00",
+    "runMean": 8,
+    "baseMean": 12.2,
+    "excess": -4.1,
+    "ok": true,
+    "P": 0.893
+   },
+   {
+    "t": "10:15",
+    "runMean": 33.2,
+    "baseMean": 7.5,
+    "excess": 25.8,
+    "ok": false,
+    "P": 0.953
+   },
+   {
+    "t": "10:30",
+    "runMean": 47.8,
+    "baseMean": 12,
+    "excess": 35.8,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "10:45",
+    "runMean": 57.7,
+    "baseMean": 10.7,
+    "excess": 47,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "11:00",
+    "runMean": 71.6,
+    "baseMean": 9,
+    "excess": 62.5,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "11:15",
+    "runMean": 80,
+    "baseMean": 9.5,
+    "excess": 70.5,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "11:30",
+    "runMean": 79,
+    "baseMean": 6.7,
+    "excess": 72.3,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "11:45",
+    "runMean": 61.6,
+    "baseMean": 7.3,
+    "excess": 54.3,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "12:00",
+    "runMean": 52.2,
+    "baseMean": 14.3,
+    "excess": 37.9,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "12:15",
+    "runMean": 48,
+    "baseMean": 16.6,
+    "excess": 31.4,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "12:30",
+    "runMean": 37,
+    "baseMean": 11.4,
+    "excess": 25.6,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "12:45",
+    "runMean": 30.6,
+    "baseMean": 10.4,
+    "excess": 20.3,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "13:00",
+    "runMean": 19.1,
+    "baseMean": 4.6,
+    "excess": 14.5,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "13:15",
+    "runMean": 9.3,
+    "baseMean": 1.9,
+    "excess": 7.3,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "13:30",
+    "runMean": 5.5,
+    "baseMean": 2.1,
+    "excess": 3.3,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "13:45",
+    "runMean": 2.6,
+    "baseMean": 2,
+    "excess": 0.6,
+    "ok": true,
+    "P": 0.949
+   },
+   {
+    "t": "14:00",
+    "runMean": 0.8,
+    "baseMean": 1.2,
+    "excess": -0.4,
+    "ok": true,
+    "P": 0.912
+   },
+   {
+    "t": "14:15",
+    "runMean": 0.5,
+    "baseMean": 1,
+    "excess": -0.5,
+    "ok": true,
+    "P": 0.867
+   },
+   {
+    "t": "14:30",
+    "runMean": 4.1,
+    "baseMean": 1.6,
+    "excess": 2.4,
+    "ok": true,
+    "P": 0.906
+   },
+   {
+    "t": "14:45",
+    "runMean": 3.7,
+    "baseMean": 1.5,
+    "excess": 2.2,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "15:00",
+    "runMean": 4.5,
+    "baseMean": 1.5,
+    "excess": 3,
+    "ok": true,
+    "P": 0.923
+   },
+   {
+    "t": "15:15",
+    "runMean": 8.2,
+    "baseMean": 1.4,
+    "excess": 6.8,
+    "ok": true,
+    "P": 0.938
+   },
+   {
+    "t": "15:30",
+    "runMean": 6.3,
+    "baseMean": 1.5,
+    "excess": 4.8,
+    "ok": true,
+    "P": 0.948
+   },
+   {
+    "t": "15:45",
+    "runMean": 6.9,
+    "baseMean": 2.2,
+    "excess": 4.8,
+    "ok": true,
+    "P": 0.967
+   },
+   {
+    "t": "16:00",
+    "runMean": 7.5,
+    "baseMean": 2.3,
+    "excess": 5.2,
+    "ok": true,
+    "P": 0.98
+   },
+   {
+    "t": "16:15",
+    "runMean": 3.5,
+    "baseMean": 2.3,
+    "excess": 1.2,
+    "ok": true,
+    "P": 0.977
+   },
+   {
+    "t": "16:30",
+    "runMean": 5.4,
+    "baseMean": 3.1,
+    "excess": 2.3,
+    "ok": true,
+    "P": 0.968
+   },
+   {
+    "t": "16:45",
+    "runMean": 8.6,
+    "baseMean": 4.6,
+    "excess": 4,
+    "ok": true,
+    "P": 0.943
+   },
+   {
+    "t": "17:00",
+    "runMean": 15.8,
+    "baseMean": 11,
+    "excess": 4.8,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "17:15",
+    "runMean": 13.7,
+    "baseMean": 9.6,
+    "excess": 4,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "17:30",
+    "runMean": 10.7,
+    "baseMean": 8,
+    "excess": 2.7,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "17:45",
+    "runMean": 9,
+    "baseMean": 7.5,
+    "excess": 1.5,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "18:00",
+    "runMean": 4.2,
+    "baseMean": 4.2,
+    "excess": 0,
+    "ok": true,
+    "P": 0.983
+   },
+   {
+    "t": "18:15",
+    "runMean": 6,
+    "baseMean": 6,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "18:30",
+    "runMean": 6.1,
+    "baseMean": 5.9,
+    "excess": 0.1,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "18:45",
+    "runMean": 6.6,
+    "baseMean": 6.4,
+    "excess": 0.2,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "19:00",
+    "runMean": 4.6,
+    "baseMean": 4.4,
+    "excess": 0.1,
+    "ok": true,
+    "P": 0.902
+   },
+   {
+    "t": "19:15",
+    "runMean": 3.7,
+    "baseMean": 3,
+    "excess": 0.7,
+    "ok": true,
+    "P": 0.81
+   },
+   {
+    "t": "19:30",
+    "runMean": 7,
+    "baseMean": 5.8,
+    "excess": 1.2,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "19:45",
+    "runMean": 5.4,
+    "baseMean": 4,
+    "excess": 1.4,
+    "ok": true,
+    "P": 0.935
+   },
+   {
+    "t": "20:00",
+    "runMean": 4.5,
+    "baseMean": 3.3,
+    "excess": 1.2,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "20:15",
+    "runMean": 5.8,
+    "baseMean": 4.4,
+    "excess": 1.4,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "20:30",
+    "runMean": 3.4,
+    "baseMean": 2.5,
+    "excess": 0.9,
+    "ok": true,
+    "P": 0.958
+   },
+   {
+    "t": "20:45",
+    "runMean": 7.1,
+    "baseMean": 6.4,
+    "excess": 0.7,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "21:00",
+    "runMean": 14.1,
+    "baseMean": 11.1,
+    "excess": 2.9,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "21:15",
+    "runMean": 12.2,
+    "baseMean": 9.7,
+    "excess": 2.5,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "21:30",
+    "runMean": 16.1,
+    "baseMean": 12.7,
+    "excess": 3.3,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "21:45",
+    "runMean": 13.1,
+    "baseMean": 9.4,
+    "excess": 3.7,
+    "ok": true,
+    "P": 0.773
+   },
+   {
+    "t": "22:00",
+    "runMean": 5.8,
+    "baseMean": 5.8,
+    "excess": 0,
+    "ok": true,
+    "P": 0.6
+   },
+   {
+    "t": "22:15",
+    "runMean": 21.2,
+    "baseMean": 21.2,
+    "excess": 0,
+    "ok": true,
+    "P": 0.897
+   },
+   {
+    "t": "22:30",
+    "runMean": 18.4,
+    "baseMean": 18.4,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "22:45",
+    "runMean": 19.3,
+    "baseMean": 19.3,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "23:00",
+    "runMean": 24.9,
+    "baseMean": 24.9,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "23:15",
+    "runMean": 17,
+    "baseMean": 17,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "23:30",
+    "runMean": 30.4,
+    "baseMean": 30.4,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "23:45",
+    "runMean": 42,
+    "baseMean": 42,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "00:00 +1",
+    "runMean": 79,
+    "baseMean": 79,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "00:15 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "00:30 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "00:45 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "01:00 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "01:15 +1",
+    "runMean": 187,
+    "baseMean": 187,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "01:30 +1",
+    "runMean": 187,
+    "baseMean": 187,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "01:45 +1",
+    "runMean": 187,
+    "baseMean": 187,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "02:00 +1",
+    "runMean": 187,
+    "baseMean": 187,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "02:15 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "02:30 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "02:45 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "03:00 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "03:15 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "03:30 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "03:45 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "04:00 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   }
+  ],
+  "trAt": "13:00",
+  "R": {
+   "points": 24,
+   "sum1mP": 2.668,
+   "R": 0.67
+  },
+  "affTop": [
+   {
+    "a": "SLC",
+    "sum": 258,
+    "n": 11,
+    "mean": 23.5
+   },
+   {
+    "a": "ICT",
+    "sum": 193,
+    "n": 3,
+    "mean": 64.3
+   },
+   {
+    "a": "MHT",
+    "sum": 176,
+    "n": 9,
+    "mean": 19.6
+   },
+   {
+    "a": "SRQ",
+    "sum": 168,
+    "n": 11,
+    "mean": 15.3
+   },
+   {
+    "a": "MKE",
+    "sum": 153,
+    "n": 9,
+    "mean": 17
+   },
+   {
+    "a": "SAV",
+    "sum": 106,
+    "n": 7,
+    "mean": 15.1
+   },
+   {
+    "a": "PDX",
+    "sum": 86,
+    "n": 5,
+    "mean": 17.2
+   },
+   {
+    "a": "MAF",
+    "sum": 51,
+    "n": 3,
+    "mean": 17
+   }
+  ],
+  "affCount": 8,
+  "chain": [
+   {
+    "leg": "BWI→MKE",
+    "tail": "N7819A",
+    "car": "WN",
+    "sched": "08:55",
+    "own": 0,
+    "schedTurn": 110,
+    "turn": 30,
+    "prevArr": "06:55",
+    "inboundReady": "07:25",
+    "ready": "08:55",
+    "dep": "11:00",
+    "block": 125,
+    "air": -3,
+    "arr": "13:02",
+    "delay": 125,
+    "baseDelay": 0,
+    "excess": 125,
+    "waitIn": 0,
+    "waitQ": 125
+   },
+   {
+    "leg": "MKE→DEN",
+    "tail": "N7819A",
+    "car": "WN",
+    "sched": "11:35",
+    "own": 8,
+    "schedTurn": 35,
+    "turn": 30,
+    "prevArr": "13:02",
+    "inboundReady": "13:32",
+    "ready": "13:32",
+    "dep": "13:32",
+    "block": 165,
+    "air": -11,
+    "arr": "16:06",
+    "delay": 117,
+    "baseDelay": 8,
+    "excess": 109,
+    "waitIn": 109,
+    "waitQ": 0
+   },
+   {
+    "leg": "DEN→ICT",
+    "tail": "N7819A",
+    "car": "WN",
+    "sched": "15:10",
+    "own": 1,
+    "schedTurn": 50,
+    "turn": 30,
+    "prevArr": "16:06",
+    "inboundReady": "16:36",
+    "ready": "16:36",
+    "dep": "16:36",
+    "block": 75,
+    "air": 38,
+    "arr": "18:29",
+    "delay": 86,
+    "baseDelay": 1,
+    "excess": 85,
+    "waitIn": 85,
+    "waitQ": 0
+   },
+   {
+    "leg": "ICT→STL",
+    "tail": "N7819A",
+    "car": "WN",
+    "sched": "17:20",
+    "own": 0,
+    "schedTurn": 55,
+    "turn": 30,
+    "prevArr": "18:29",
+    "inboundReady": "18:59",
+    "ready": "18:59",
+    "dep": "18:59",
+    "block": 75,
+    "air": -4,
+    "arr": "20:10",
+    "delay": 99,
+    "baseDelay": 14,
+    "excess": 85,
+    "waitIn": 99,
+    "waitQ": 0
+   },
+   {
+    "leg": "STL→HOU",
+    "tail": "N7819A",
+    "car": "WN",
+    "sched": "19:40",
+    "own": 0,
+    "schedTurn": 65,
+    "turn": 30,
+    "prevArr": "20:10",
+    "inboundReady": "20:40",
+    "ready": "20:40",
+    "dep": "20:40",
+    "block": 135,
+    "air": -8,
+    "arr": "22:47",
+    "delay": 60,
+    "baseDelay": 0,
+    "excess": 60,
+    "waitIn": 60,
+    "waitQ": 0
+   },
+   {
+    "leg": "HOU→AUS",
+    "tail": "N7819A",
+    "car": "WN",
+    "sched": "22:45",
+    "own": 0,
+    "schedTurn": 50,
+    "turn": 30,
+    "prevArr": "22:47",
+    "inboundReady": "23:17",
+    "ready": "23:17",
+    "dep": "23:17",
+    "block": 50,
+    "air": -7,
+    "arr": "00:00 +1",
+    "delay": 32,
+    "baseDelay": 0,
+    "excess": 32,
+    "waitIn": 32,
+    "waitQ": 0
+   }
+  ]
+ },
+ "S1": {
+  "held": {
+   "DCA": 91,
+   "IAD": 29,
+   "BWI": 35
+  },
+  "heldWait": {
+   "DCA": 12578,
+   "IAD": 3649,
+   "BWI": 4622
+  },
+  "slots": {
+   "DCA": [
+    {
+     "slot": "10:15",
+     "cap": 10,
+     "newReady": 2,
+     "served": 10,
+     "backlogAfter": 83,
+     "baseServed": 10
+    },
+    {
+     "slot": "10:30",
+     "cap": 10,
+     "newReady": 3,
+     "served": 10,
+     "backlogAfter": 76,
+     "baseServed": 9
+    },
+    {
+     "slot": "10:45",
+     "cap": 10,
+     "newReady": 4,
+     "served": 10,
+     "backlogAfter": 70,
+     "baseServed": 4
+    },
+    {
+     "slot": "11:00",
+     "cap": 10,
+     "newReady": 5,
+     "served": 10,
+     "backlogAfter": 65,
+     "baseServed": 5
+    },
+    {
+     "slot": "11:15",
+     "cap": 10,
+     "newReady": 1,
+     "served": 10,
+     "backlogAfter": 56,
+     "baseServed": 1
+    },
+    {
+     "slot": "11:30",
+     "cap": 10,
+     "newReady": 6,
+     "served": 10,
+     "backlogAfter": 52,
+     "baseServed": 8
+    },
+    {
+     "slot": "11:45",
+     "cap": 10,
+     "newReady": 6,
+     "served": 10,
+     "backlogAfter": 48,
+     "baseServed": 8
+    },
+    {
+     "slot": "12:00",
+     "cap": 10,
+     "newReady": 4,
+     "served": 10,
+     "backlogAfter": 42,
+     "baseServed": 5
+    },
+    {
+     "slot": "12:15",
+     "cap": 10,
+     "newReady": 4,
+     "served": 10,
+     "backlogAfter": 36,
+     "baseServed": 4
+    },
+    {
+     "slot": "12:30",
+     "cap": 10,
+     "newReady": 3,
+     "served": 10,
+     "backlogAfter": 29,
+     "baseServed": 5
+    },
+    {
+     "slot": "12:45",
+     "cap": 10,
+     "newReady": 4,
+     "served": 10,
+     "backlogAfter": 23,
+     "baseServed": 8
+    },
+    {
+     "slot": "13:00",
+     "cap": 10,
+     "newReady": 5,
+     "served": 10,
+     "backlogAfter": 18,
+     "baseServed": 7
+    },
+    {
+     "slot": "13:15",
+     "cap": 10,
+     "newReady": 2,
+     "served": 10,
+     "backlogAfter": 10,
+     "baseServed": 2
+    },
+    {
+     "slot": "13:30",
+     "cap": 10,
+     "newReady": 3,
+     "served": 10,
+     "backlogAfter": 3,
+     "baseServed": 5
+    },
+    {
+     "slot": "13:45",
+     "cap": 10,
+     "newReady": 8,
+     "served": 10,
+     "backlogAfter": 1,
+     "baseServed": 10
+    },
+    {
+     "slot": "14:00",
+     "cap": 10,
+     "newReady": 6,
+     "served": 7,
+     "backlogAfter": 0,
+     "baseServed": 3
+    },
+    {
+     "slot": "14:15",
+     "cap": 10,
+     "newReady": 4,
+     "served": 4,
+     "backlogAfter": 0,
+     "baseServed": 2
+    },
+    {
+     "slot": "14:30",
+     "cap": 10,
+     "newReady": 3,
+     "served": 3,
+     "backlogAfter": 0,
+     "baseServed": 6
+    },
+    {
+     "slot": "14:45",
+     "cap": 10,
+     "newReady": 8,
+     "served": 8,
+     "backlogAfter": 0,
+     "baseServed": 10
+    },
+    {
+     "slot": "15:00",
+     "cap": 10,
+     "newReady": 8,
+     "served": 8,
+     "backlogAfter": 0,
+     "baseServed": 9
+    }
+   ],
+   "IAD": [
+    {
+     "slot": "10:15",
+     "cap": 6,
+     "newReady": 2,
+     "served": 6,
+     "backlogAfter": 25,
+     "baseServed": 2
+    },
+    {
+     "slot": "10:30",
+     "cap": 6,
+     "newReady": 0,
+     "served": 6,
+     "backlogAfter": 19,
+     "baseServed": 0
+    },
+    {
+     "slot": "10:45",
+     "cap": 6,
+     "newReady": 0,
+     "served": 6,
+     "backlogAfter": 13,
+     "baseServed": 0
+    },
+    {
+     "slot": "11:00",
+     "cap": 6,
+     "newReady": 1,
+     "served": 6,
+     "backlogAfter": 8,
+     "baseServed": 1
+    },
+    {
+     "slot": "11:15",
+     "cap": 6,
+     "newReady": 3,
+     "served": 6,
+     "backlogAfter": 5,
+     "baseServed": 3
+    },
+    {
+     "slot": "11:30",
+     "cap": 6,
+     "newReady": 1,
+     "served": 6,
+     "backlogAfter": 0,
+     "baseServed": 1
+    },
+    {
+     "slot": "11:45",
+     "cap": 6,
+     "newReady": 1,
+     "served": 1,
+     "backlogAfter": 0,
+     "baseServed": 1
+    },
+    {
+     "slot": "12:00",
+     "cap": 6,
+     "newReady": 0,
+     "served": 0,
+     "backlogAfter": 0,
+     "baseServed": 0
+    },
+    {
+     "slot": "12:15",
+     "cap": 6,
+     "newReady": 1,
+     "served": 1,
+     "backlogAfter": 0,
+     "baseServed": 1
+    },
+    {
+     "slot": "12:30",
+     "cap": 6,
+     "newReady": 10,
+     "served": 6,
+     "backlogAfter": 4,
+     "baseServed": 6
+    },
+    {
+     "slot": "12:45",
+     "cap": 6,
+     "newReady": 4,
+     "served": 6,
+     "backlogAfter": 2,
+     "baseServed": 6
+    },
+    {
+     "slot": "13:00",
+     "cap": 6,
+     "newReady": 4,
+     "served": 6,
+     "backlogAfter": 0,
+     "baseServed": 6
+    },
+    {
+     "slot": "13:15",
+     "cap": 6,
+     "newReady": 0,
+     "served": 0,
+     "backlogAfter": 0,
+     "baseServed": 1
+    },
+    {
+     "slot": "13:30",
+     "cap": 6,
+     "newReady": 0,
+     "served": 0,
+     "backlogAfter": 0,
+     "baseServed": 0
+    },
+    {
+     "slot": "13:45",
+     "cap": 6,
+     "newReady": 1,
+     "served": 1,
+     "backlogAfter": 0,
+     "baseServed": 0
+    },
+    {
+     "slot": "14:00",
+     "cap": 6,
+     "newReady": 1,
+     "served": 1,
+     "backlogAfter": 0,
+     "baseServed": 1
+    },
+    {
+     "slot": "14:15",
+     "cap": 6,
+     "newReady": 0,
+     "served": 0,
+     "backlogAfter": 0,
+     "baseServed": 0
+    },
+    {
+     "slot": "14:30",
+     "cap": 6,
+     "newReady": 0,
+     "served": 0,
+     "backlogAfter": 0,
+     "baseServed": 0
+    },
+    {
+     "slot": "14:45",
+     "cap": 6,
+     "newReady": 1,
+     "served": 1,
+     "backlogAfter": 0,
+     "baseServed": 1
+    },
+    {
+     "slot": "15:00",
+     "cap": 6,
+     "newReady": 0,
+     "served": 0,
+     "backlogAfter": 0,
+     "baseServed": 0
+    }
+   ],
+   "BWI": [
+    {
+     "slot": "10:15",
+     "cap": 7,
+     "newReady": 5,
+     "served": 7,
+     "backlogAfter": 33,
+     "baseServed": 5
+    },
+    {
+     "slot": "10:30",
+     "cap": 7,
+     "newReady": 6,
+     "served": 7,
+     "backlogAfter": 32,
+     "baseServed": 6
+    },
+    {
+     "slot": "10:45",
+     "cap": 7,
+     "newReady": 12,
+     "served": 7,
+     "backlogAfter": 37,
+     "baseServed": 7
+    },
+    {
+     "slot": "11:00",
+     "cap": 7,
+     "newReady": 5,
+     "served": 7,
+     "backlogAfter": 35,
+     "baseServed": 7
+    },
+    {
+     "slot": "11:15",
+     "cap": 7,
+     "newReady": 1,
+     "served": 7,
+     "backlogAfter": 29,
+     "baseServed": 4
+    },
+    {
+     "slot": "11:30",
+     "cap": 7,
+     "newReady": 1,
+     "served": 7,
+     "backlogAfter": 23,
+     "baseServed": 1
+    },
+    {
+     "slot": "11:45",
+     "cap": 7,
+     "newReady": 4,
+     "served": 7,
+     "backlogAfter": 20,
+     "baseServed": 4
+    },
+    {
+     "slot": "12:00",
+     "cap": 7,
+     "newReady": 4,
+     "served": 7,
+     "backlogAfter": 17,
+     "baseServed": 4
+    },
+    {
+     "slot": "12:15",
+     "cap": 7,
+     "newReady": 1,
+     "served": 7,
+     "backlogAfter": 11,
+     "baseServed": 1
+    },
+    {
+     "slot": "12:30",
+     "cap": 7,
+     "newReady": 1,
+     "served": 7,
+     "backlogAfter": 5,
+     "baseServed": 1
+    },
+    {
+     "slot": "12:45",
+     "cap": 7,
+     "newReady": 4,
+     "served": 7,
+     "backlogAfter": 2,
+     "baseServed": 4
+    },
+    {
+     "slot": "13:00",
+     "cap": 7,
+     "newReady": 5,
+     "served": 7,
+     "backlogAfter": 0,
+     "baseServed": 6
+    },
+    {
+     "slot": "13:15",
+     "cap": 7,
+     "newReady": 0,
+     "served": 0,
+     "backlogAfter": 0,
+     "baseServed": 0
+    },
+    {
+     "slot": "13:30",
+     "cap": 7,
+     "newReady": 2,
+     "served": 2,
+     "backlogAfter": 0,
+     "baseServed": 2
+    },
+    {
+     "slot": "13:45",
+     "cap": 7,
+     "newReady": 1,
+     "served": 1,
+     "backlogAfter": 0,
+     "baseServed": 3
+    },
+    {
+     "slot": "14:00",
+     "cap": 7,
+     "newReady": 2,
+     "served": 2,
+     "backlogAfter": 0,
+     "baseServed": 2
+    },
+    {
+     "slot": "14:15",
+     "cap": 7,
+     "newReady": 3,
+     "served": 3,
+     "backlogAfter": 0,
+     "baseServed": 3
+    },
+    {
+     "slot": "14:30",
+     "cap": 7,
+     "newReady": 2,
+     "served": 2,
+     "backlogAfter": 0,
+     "baseServed": 2
+    },
+    {
+     "slot": "14:45",
+     "cap": 7,
+     "newReady": 2,
+     "served": 2,
+     "backlogAfter": 0,
+     "baseServed": 3
+    },
+    {
+     "slot": "15:00",
+     "cap": 7,
+     "newReady": 8,
+     "served": 7,
+     "backlogAfter": 1,
+     "baseServed": 7
+    }
+   ]
+  },
+  "pct": [
+   {
+    "slot": "10:15",
+    "DCA": 10,
+    "IAD": 6,
+    "BWI": 7,
+    "total": 23
+   },
+   {
+    "slot": "10:30",
+    "DCA": 10,
+    "IAD": 6,
+    "BWI": 7,
+    "total": 23
+   },
+   {
+    "slot": "10:45",
+    "DCA": 10,
+    "IAD": 6,
+    "BWI": 7,
+    "total": 23
+   },
+   {
+    "slot": "11:00",
+    "DCA": 10,
+    "IAD": 6,
+    "BWI": 7,
+    "total": 23
+   },
+   {
+    "slot": "11:15",
+    "DCA": 10,
+    "IAD": 6,
+    "BWI": 7,
+    "total": 23
+   },
+   {
+    "slot": "11:30",
+    "DCA": 10,
+    "IAD": 6,
+    "BWI": 7,
+    "total": 23
+   },
+   {
+    "slot": "11:45",
+    "DCA": 10,
+    "IAD": 1,
+    "BWI": 7,
+    "total": 18
+   },
+   {
+    "slot": "12:00",
+    "DCA": 10,
+    "IAD": 0,
+    "BWI": 7,
+    "total": 17
+   },
+   {
+    "slot": "12:15",
+    "DCA": 10,
+    "IAD": 1,
+    "BWI": 7,
+    "total": 18
+   },
+   {
+    "slot": "12:30",
+    "DCA": 10,
+    "IAD": 6,
+    "BWI": 7,
+    "total": 23
+   },
+   {
+    "slot": "12:45",
+    "DCA": 10,
+    "IAD": 6,
+    "BWI": 7,
+    "total": 23
+   },
+   {
+    "slot": "13:00",
+    "DCA": 10,
+    "IAD": 6,
+    "BWI": 7,
+    "total": 23
+   },
+   {
+    "slot": "13:15",
+    "DCA": 10,
+    "IAD": 0,
+    "BWI": 0,
+    "total": 10
+   },
+   {
+    "slot": "13:30",
+    "DCA": 10,
+    "IAD": 0,
+    "BWI": 2,
+    "total": 12
+   },
+   {
+    "slot": "13:45",
+    "DCA": 10,
+    "IAD": 1,
+    "BWI": 1,
+    "total": 12
+   },
+   {
+    "slot": "14:00",
+    "DCA": 7,
+    "IAD": 1,
+    "BWI": 2,
+    "total": 10
+   }
+  ],
+  "decomp": {
+   "excessDMV": 32753,
+   "queuePart": 26283,
+   "inboundPart": 6470,
+   "excessElsewhereNet": 27468,
+   "excessElsewherePos": 27468
+  },
+  "m": {
+   "TR_h_after_restart": 9.25,
+   "TR_censored": false,
+   "resilience_loss_R_h": 2.7,
+   "excess_DMV_dep_delay_min": 32753,
+   "excess_delay_other_airports_min": 27468,
+   "other_airports_mean_excess_over_15min": 50,
+   "share_after_restart_delay_from_inbound": 0.559
+  },
+  "trRows": [
+   {
+    "t": "09:15",
+    "runMean": null,
+    "baseMean": 5.6,
+    "excess": null,
+    "ok": true,
+    "P": 0
+   },
+   {
+    "t": "09:30",
+    "runMean": null,
+    "baseMean": 8.4,
+    "excess": null,
+    "ok": true,
+    "P": 0
+   },
+   {
+    "t": "09:45",
+    "runMean": null,
+    "baseMean": 9.7,
+    "excess": null,
+    "ok": true,
+    "P": 0
+   },
+   {
+    "t": "10:00",
+    "runMean": null,
+    "baseMean": 12.2,
+    "excess": null,
+    "ok": true,
+    "P": 0
+   },
+   {
+    "t": "10:15",
+    "runMean": 154.6,
+    "baseMean": 7.5,
+    "excess": 147.2,
+    "ok": false,
+    "P": 0.535
+   },
+   {
+    "t": "10:30",
+    "runMean": 148,
+    "baseMean": 12,
+    "excess": 136,
+    "ok": false,
+    "P": 0.979
+   },
+   {
+    "t": "10:45",
+    "runMean": 143.9,
+    "baseMean": 10.7,
+    "excess": 133.2,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "11:00",
+    "runMean": 142.6,
+    "baseMean": 9,
+    "excess": 133.5,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "11:15",
+    "runMean": 136.8,
+    "baseMean": 9.5,
+    "excess": 127.3,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "11:30",
+    "runMean": 130.3,
+    "baseMean": 6.7,
+    "excess": 123.5,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "11:45",
+    "runMean": 121.7,
+    "baseMean": 7.3,
+    "excess": 114.4,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "12:00",
+    "runMean": 113.1,
+    "baseMean": 14.3,
+    "excess": 98.8,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "12:15",
+    "runMean": 105.9,
+    "baseMean": 16.6,
+    "excess": 89.3,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "12:30",
+    "runMean": 91.8,
+    "baseMean": 11.4,
+    "excess": 80.4,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "12:45",
+    "runMean": 75.5,
+    "baseMean": 10.4,
+    "excess": 65.2,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "13:00",
+    "runMean": 63.7,
+    "baseMean": 4.6,
+    "excess": 59.1,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "13:15",
+    "runMean": 50.2,
+    "baseMean": 1.9,
+    "excess": 48.3,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "13:30",
+    "runMean": 42.9,
+    "baseMean": 2.1,
+    "excess": 40.8,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "13:45",
+    "runMean": 41.8,
+    "baseMean": 2,
+    "excess": 39.8,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "14:00",
+    "runMean": 32.8,
+    "baseMean": 1.2,
+    "excess": 31.7,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "14:15",
+    "runMean": 37.6,
+    "baseMean": 1,
+    "excess": 36.6,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "14:30",
+    "runMean": 36.9,
+    "baseMean": 1.6,
+    "excess": 35.3,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "14:45",
+    "runMean": 36.8,
+    "baseMean": 1.5,
+    "excess": 35.3,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "15:00",
+    "runMean": 34.6,
+    "baseMean": 1.5,
+    "excess": 33.1,
+    "ok": false,
+    "P": 0.821
+   },
+   {
+    "t": "15:15",
+    "runMean": 29.9,
+    "baseMean": 1.4,
+    "excess": 28.6,
+    "ok": false,
+    "P": 0.833
+   },
+   {
+    "t": "15:30",
+    "runMean": 26.8,
+    "baseMean": 1.5,
+    "excess": 25.3,
+    "ok": false,
+    "P": 0.845
+   },
+   {
+    "t": "15:45",
+    "runMean": 23.8,
+    "baseMean": 2.2,
+    "excess": 21.7,
+    "ok": false,
+    "P": 0.9
+   },
+   {
+    "t": "16:00",
+    "runMean": 26,
+    "baseMean": 2.3,
+    "excess": 23.7,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "16:15",
+    "runMean": 24.3,
+    "baseMean": 2.3,
+    "excess": 22,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "16:30",
+    "runMean": 28.8,
+    "baseMean": 3.1,
+    "excess": 25.7,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "16:45",
+    "runMean": 35.1,
+    "baseMean": 4.6,
+    "excess": 30.5,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "17:00",
+    "runMean": 33.4,
+    "baseMean": 11,
+    "excess": 22.4,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "17:15",
+    "runMean": 27.8,
+    "baseMean": 9.6,
+    "excess": 18.2,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "17:30",
+    "runMean": 23.7,
+    "baseMean": 8,
+    "excess": 15.7,
+    "ok": false,
+    "P": 0.951
+   },
+   {
+    "t": "17:45",
+    "runMean": 16.1,
+    "baseMean": 7.5,
+    "excess": 8.6,
+    "ok": true,
+    "P": 0.954
+   },
+   {
+    "t": "18:00",
+    "runMean": 13.6,
+    "baseMean": 4.2,
+    "excess": 9.4,
+    "ok": true,
+    "P": 0.917
+   },
+   {
+    "t": "18:15",
+    "runMean": 18,
+    "baseMean": 6,
+    "excess": 12.1,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "18:30",
+    "runMean": 18.2,
+    "baseMean": 5.9,
+    "excess": 12.2,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "18:45",
+    "runMean": 25.5,
+    "baseMean": 6.4,
+    "excess": 19.1,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "19:00",
+    "runMean": 21.6,
+    "baseMean": 4.4,
+    "excess": 17.1,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "19:15",
+    "runMean": 19.5,
+    "baseMean": 3,
+    "excess": 16.5,
+    "ok": false,
+    "P": 1
+   },
+   {
+    "t": "19:30",
+    "runMean": 18.2,
+    "baseMean": 5.8,
+    "excess": 12.4,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "19:45",
+    "runMean": 11.3,
+    "baseMean": 4,
+    "excess": 7.4,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "20:00",
+    "runMean": 8.6,
+    "baseMean": 3.3,
+    "excess": 5.3,
+    "ok": true,
+    "P": 0.98
+   },
+   {
+    "t": "20:15",
+    "runMean": 6.8,
+    "baseMean": 4.4,
+    "excess": 2.4,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "20:30",
+    "runMean": 4.4,
+    "baseMean": 2.5,
+    "excess": 1.9,
+    "ok": true,
+    "P": 0.896
+   },
+   {
+    "t": "20:45",
+    "runMean": 8.9,
+    "baseMean": 6.4,
+    "excess": 2.4,
+    "ok": true,
+    "P": 0.956
+   },
+   {
+    "t": "21:00",
+    "runMean": 17.6,
+    "baseMean": 11.1,
+    "excess": 6.5,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "21:15",
+    "runMean": 19.3,
+    "baseMean": 9.7,
+    "excess": 9.6,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "21:30",
+    "runMean": 23.8,
+    "baseMean": 12.7,
+    "excess": 11.1,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "21:45",
+    "runMean": 20.8,
+    "baseMean": 9.4,
+    "excess": 11.4,
+    "ok": true,
+    "P": 0.955
+   },
+   {
+    "t": "22:00",
+    "runMean": 10.6,
+    "baseMean": 5.8,
+    "excess": 4.8,
+    "ok": true,
+    "P": 0.629
+   },
+   {
+    "t": "22:15",
+    "runMean": 22.1,
+    "baseMean": 21.2,
+    "excess": 0.9,
+    "ok": true,
+    "P": 0.897
+   },
+   {
+    "t": "22:30",
+    "runMean": 21.7,
+    "baseMean": 18.4,
+    "excess": 3.3,
+    "ok": true,
+    "P": 0.958
+   },
+   {
+    "t": "22:45",
+    "runMean": 24.3,
+    "baseMean": 19.3,
+    "excess": 5.1,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "23:00",
+    "runMean": 31.3,
+    "baseMean": 24.9,
+    "excess": 6.3,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "23:15",
+    "runMean": 30.2,
+    "baseMean": 17,
+    "excess": 13.1,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "23:30",
+    "runMean": 44.3,
+    "baseMean": 30.4,
+    "excess": 13.9,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "23:45",
+    "runMean": 44.9,
+    "baseMean": 42,
+    "excess": 2.9,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "00:00 +1",
+    "runMean": 53,
+    "baseMean": 79,
+    "excess": -26,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "00:15 +1",
+    "runMean": 50,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "00:30 +1",
+    "runMean": 50,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "00:45 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "01:00 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "01:15 +1",
+    "runMean": 187,
+    "baseMean": 187,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "01:30 +1",
+    "runMean": 187,
+    "baseMean": 187,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "01:45 +1",
+    "runMean": 187,
+    "baseMean": 187,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "02:00 +1",
+    "runMean": 187,
+    "baseMean": 187,
+    "excess": 0,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "02:15 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "02:30 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "02:45 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "03:00 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "03:15 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "03:30 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "03:45 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   },
+   {
+    "t": "04:00 +1",
+    "runMean": null,
+    "baseMean": null,
+    "excess": null,
+    "ok": true,
+    "P": 1
+   }
+  ],
+  "trAt": "19:30",
+  "R": {
+   "points": 50,
+   "sum1mP": 10.793,
+   "R": 2.7
+  },
+  "affTop": [
+   {
+    "a": "IND",
+    "sum": 680,
+    "n": 31,
+    "mean": 21.9
+   },
+   {
+    "a": "RDU",
+    "sum": 676,
+    "n": 33,
+    "mean": 20.5
+   },
+   {
+    "a": "CHS",
+    "sum": 622,
+    "n": 16,
+    "mean": 38.9
+   },
+   {
+    "a": "BDL",
+    "sum": 580,
+    "n": 24,
+    "mean": 24.2
+   },
+   {
+    "a": "LAX",
+    "sum": 535,
+    "n": 31,
+    "mean": 17.3
+   },
+   {
+    "a": "MCI",
+    "sum": 457,
+    "n": 27,
+    "mean": 16.9
+   },
+   {
+    "a": "MSY",
+    "sum": 432,
+    "n": 21,
+    "mean": 20.6
+   },
+   {
+    "a": "PBI",
+    "sum": 426,
+    "n": 15,
+    "mean": 28.4
+   }
+  ],
+  "affCount": 50,
+  "chain": [
+   {
+    "leg": "DCA→BDL",
+    "tail": "N702PS",
+    "car": "OH",
+    "sched": "07:22",
+    "own": 0,
+    "schedTurn": 45,
+    "turn": 30,
+    "prevArr": "06:47",
+    "inboundReady": "07:17",
+    "ready": "07:22",
+    "dep": "10:15",
+    "block": 83,
+    "air": 5,
+    "arr": "11:43",
+    "delay": 173,
+    "baseDelay": 0,
+    "excess": 173,
+    "waitIn": 0,
+    "waitQ": 173
+   },
+   {
+    "leg": "BDL→DCA",
+    "tail": "N702PS",
+    "car": "OH",
+    "sched": "09:19",
+    "own": 0,
+    "schedTurn": 34,
+    "turn": 30,
+    "prevArr": "11:43",
+    "inboundReady": "12:13",
+    "ready": "12:13",
+    "dep": "12:13",
+    "block": 101,
+    "air": -14,
+    "arr": "13:40",
+    "delay": 174,
+    "baseDelay": 1,
+    "excess": 173,
+    "waitIn": 174,
+    "waitQ": 0
+   },
+   {
+    "leg": "DCA→BDL",
+    "tail": "N702PS",
+    "car": "OH",
+    "sched": "11:44",
+    "own": 0,
+    "schedTurn": 44,
+    "turn": 30,
+    "prevArr": "13:40",
+    "inboundReady": "14:10",
+    "ready": "14:10",
+    "dep": "14:10",
+    "block": 81,
+    "air": -1,
+    "arr": "15:30",
+    "delay": 146,
+    "baseDelay": 0,
+    "excess": 146,
+    "waitIn": 146,
+    "waitQ": 0
+   },
+   {
+    "leg": "BDL→DCA",
+    "tail": "N702PS",
+    "car": "OH",
+    "sched": "13:37",
+    "own": 0,
+    "schedTurn": 32,
+    "turn": 30,
+    "prevArr": "15:30",
+    "inboundReady": "16:00",
+    "ready": "16:00",
+    "dep": "16:00",
+    "block": 94,
+    "air": 6,
+    "arr": "17:40",
+    "delay": 143,
+    "baseDelay": 0,
+    "excess": 143,
+    "waitIn": 143,
+    "waitQ": 0
+   },
+   {
+    "leg": "DCA→HSV",
+    "tail": "N702PS",
+    "car": "OH",
+    "sched": "15:59",
+    "own": 0,
+    "schedTurn": 48,
+    "turn": 30,
+    "prevArr": "17:40",
+    "inboundReady": "18:10",
+    "ready": "18:10",
+    "dep": "18:10",
+    "block": 134,
+    "air": -7,
+    "arr": "20:17",
+    "delay": 131,
+    "baseDelay": 0,
+    "excess": 131,
+    "waitIn": 131,
+    "waitQ": 0
+   },
+   {
+    "leg": "HSV→DCA",
+    "tail": "N702PS",
+    "car": "OH",
+    "sched": "18:46",
+    "own": 0,
+    "schedTurn": 33,
+    "turn": 30,
+    "prevArr": "20:17",
+    "inboundReady": "20:47",
+    "ready": "20:47",
+    "dep": "20:47",
+    "block": 113,
+    "air": -5,
+    "arr": "22:35",
+    "delay": 121,
+    "baseDelay": 0,
+    "excess": 121,
+    "waitIn": 121,
+    "waitQ": 0
+   },
+   {
+    "leg": "DCA→RDU",
+    "tail": "N702PS",
+    "car": "OH",
+    "sched": "22:00",
+    "own": 0,
+    "schedTurn": 81,
+    "turn": 30,
+    "prevArr": "22:35",
+    "inboundReady": "23:05",
+    "ready": "23:05",
+    "dep": "23:05",
+    "block": 79,
+    "air": -8,
+    "arr": "00:16 +1",
+    "delay": 65,
+    "baseDelay": 0,
+    "excess": 65,
+    "waitIn": 65,
+    "waitQ": 0
+   }
+  ]
+ },
+ "additivity": {
+  "residualTotal": 6,
+  "legs": [
+   {
+    "leg": "IAD→RSW",
+    "tail": "N34455",
+    "sched": "17:25",
+    "S1": -2,
+    "sumS2": -4
+   },
+   {
+    "leg": "IAD→FLL",
+    "tail": "N439UA",
+    "sched": "17:41",
+    "S1": -4,
+    "sumS2": -8
+   },
+   {
+    "leg": "IAD→PHX",
+    "tail": "N69888",
+    "sched": "17:57",
+    "S1": 0,
+    "sumS2": -3
+   },
+   {
+    "leg": "IAD→DEN",
+    "tail": "N780UA",
+    "sched": "17:35",
+    "S1": -4,
+    "sumS2": -8
+   },
+   {
+    "leg": "IAD→AUS",
+    "tail": "N813UA",
+    "sched": "17:22",
+    "S1": 34,
+    "sumS2": 38
+   },
+   {
+    "leg": "BWI→TPA",
+    "tail": "N8640D",
+    "sched": "15:00",
+    "S1": 12,
+    "sumS2": 15
+   }
+  ],
+  "n": 6
+ },
+ "pctUpDiffLegs": 0
+}

@@ -1,0 +1,33 @@
+test,scenario,stopped,duration_min,TR_h_after_restart,TR_censored_at_midnight,resilience_loss_R_h,excess_DMV_dep_delay_min,excess_delay_other_airports_min,other_airports_mean_excess_over_15min,share_after_restart_delay_from_inbound
+H1,S1 shared failure,DCA+IAD+BWI,60,1.25,False,0.58,2434,655,0,0.349
+H1,S2 local event,DCA,60,0.5,False,0.43,1715,602,0,0.393
+H1,S2 local event,IAD,60,0.0,False,0.06,189,1,0,0.559
+H1,S2 local event,BWI,60,0.0,False,0.15,530,52,0,0.531
+H1,S1 shared failure,DCA+IAD+BWI,105,3.0,False,1.43,10370,5733,6,0.382
+H1,S2 local event,DCA,105,3.0,False,0.83,6975,4363,6,0.4
+H1,S2 local event,IAD,105,1.25,False,0.37,1384,334,0,0.61
+H1,S2 local event,BWI,105,1.5,False,0.46,2011,1036,0,0.613
+H1,S1 shared failure,DCA+IAD+BWI,180,9.25,False,2.7,32753,27468,50,0.559
+H1,S2 local event,DCA,180,8.75,False,1.72,21145,17428,29,0.646
+H1,S2 local event,IAD,180,2.0,False,0.48,3906,2520,3,0.769
+H1,S2 local event,BWI,180,2.75,False,0.67,7696,7520,8,0.388
+H1,S1 shared failure,DCA+IAD+BWI,240,,True,3.66,56700,56485,89,0.678
+H1,S2 local event,DCA,240,,True,2.11,35792,33008,57,0.723
+H1,S2 local event,IAD,240,2.25,False,0.55,6799,5500,4,0.658
+H1,S2 local event,BWI,240,5.75,False,1.24,14106,17980,23,0.585
+H1-national,S1 national pause (Jan 2023 type),DCA+IAD+BWI,60,1.25,False,0.58,2756,5091,1,0.462
+H1-national,S1 national pause (Jan 2023 type),DCA+IAD+BWI,105,3.5,False,1.43,11490,21503,30,0.657
+H1-national,S1 national pause (Jan 2023 type),DCA+IAD+BWI,180,13.5,False,2.89,36975,83745,116,0.885
+H1-national,S1 national pause (Jan 2023 type),DCA+IAD+BWI,240,,True,3.88,66002,163928,127,0.961
+H5,S1 baseline policy,DCA+IAD+BWI,105,3.0,False,1.43,10370,5733,6,0.382
+H5,S1 + schedule slack +15 min,DCA+IAD+BWI,105,3.0,False,1.43,9566,3177,2,0.185
+H5,S1 + restart metering (most remaining legs first),DCA+IAD+BWI,105,3.0,False,1.43,10170,5552,6,0.354
+H5,S1 + slack +15 and metering,DCA+IAD+BWI,105,3.0,False,1.43,9531,3153,2,0.177
+H5,S1 + DCA capacity +25% (single airport),DCA+IAD+BWI,105,2.25,False,1.43,9321,5081,6,0.428
+H5,S1 + PCT capacity +25%,DCA+IAD+BWI,105,3.0,False,1.43,10370,5733,6,0.382
+H5,S1 baseline policy,DCA+IAD+BWI,180,9.25,False,2.7,32753,27468,50,0.559
+H5,S1 + schedule slack +15 min,DCA+IAD+BWI,180,6.75,False,2.6,29928,18926,31,0.394
+H5,S1 + restart metering (most remaining legs first),DCA+IAD+BWI,180,9.0,False,2.61,31356,26071,41,0.504
+H5,S1 + slack +15 and metering,DCA+IAD+BWI,180,4.75,False,2.5,29333,18535,31,0.341
+H5,S1 + DCA capacity +25% (single airport),DCA+IAD+BWI,180,9.0,False,2.75,30923,26228,50,0.566
+H5,S1 + PCT capacity +25%,DCA+IAD+BWI,180,9.25,False,2.7,32753,27468,50,0.559

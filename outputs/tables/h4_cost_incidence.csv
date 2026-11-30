@@ -1,0 +1,8 @@
+party,item,low_usd,central_usd,high_usd,data_class,note
+Airlines,Gate-hold minutes (engines off),819564,1778166,2736769,observed minutes x published cost,"58,666 excess gate minutes; low = ownership+other $13.97/min, high adds crew $46.65/min"
+Airlines,Extra block minutes (taxi-out + airborne),-183456,-183456,-183456,observed minutes x published cost,"-1,820 min vs comparison days (negative = saved) at $100.80/min"
+Passengers,Delay on operated flights (time),4569993,6066542,7509116,derived (T-100 loads) x DOT VTTS,"91,384 passenger-hours; VTTS $50.0 / $66.4 / $82.2 per hour (2023 $)"
+Passengers,Cancelled passengers' wait for rebooking (time),2543662,3918806,5521754,derived + model,"7,164 displaced passengers x 7.1-9.4 h (rebooking model, national 180-min case)"
+Passengers,Meals and lodging paid out of pocket,150435,282960,458460,ASSUMPTION,"delay was not airline-controllable, so airline meal/hotel commitments did not apply"
+FAA (originating organization),Payments to airlines or passengers,0,0,0,rule,no compensation mechanism; DOT airline commitments cover only controllable delays
+Transfer airline -> passenger,"Refund exposure on cancelled trips (upper bound, not a social cost)",0,992214,1984428,derived x BTS average fare,"7,164 displaced x $277 one-way fare; share actually refunded unknown (0-100%)"

@@ -12,3 +12,14 @@ A4A value of passenger time (USD/hour),47.0,Airlines for America (2024 release)
 "IAD commercial aircraft operations, Jan 2023",15983.0,"MWAA Monthly Air Traffic Summary Report, January 2023 (1-23 ATS 3.9.23.pdf)"
 "IAD domestic commercial enplaned passengers, Jan 2023",522246.0,"MWAA Monthly Air Traffic Summary Report, January 2023 (1-23 ATS 3.9.23.pdf)"
 "IAD domestic commercial aircraft operations, Jan 2023",12505.0,"MWAA Monthly Air Traffic Summary Report, January 2023 (1-23 ATS 3.9.23.pdf)"
+"A4A crew cost per block minute, 2023 (USD)",32.68,"Airlines for America, U.S. Passenger Carrier Delay Costs (2023 edition, from DOT Form 41)"
+"A4A maintenance cost per block minute, 2023 (USD)",16.88,same
+"A4A aircraft ownership cost per block minute, 2023 (USD)",9.97,same
+"A4A other cost per block minute, 2023 (USD)",4.00,same
+"DOT VTTS air/HSR intercity personal, 2021$ per person-hour",45.30,"USDOT Benefit-Cost Analysis Guidance 2023 Update, Table A-3 note"
+"DOT VTTS air/HSR intercity business, 2021$ per person-hour",79.30,same
+"DOT VTTS air all-purpose 2015$ (central / low / high)",47.10,"DOT 2016 Revised VTTS Guidance; FAA Economic Values Sec. 1 Table 1-1 (range 38.90-58.30); purpose split 59.6% personal / 40.4% business"
+"CPI-U annual average 2015",237.017,BLS
+"CPI-U annual average 2021",270.970,BLS
+"CPI-U annual average 2023",304.702,BLS
+"Average domestic one-way itinerary fare, 1Q 2023 (USD)",277,"BTS, First Quarter 2023 Average Air Fare release"
